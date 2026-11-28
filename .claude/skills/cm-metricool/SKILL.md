@@ -21,7 +21,7 @@ description: Workflow complet de community management multi-comptes — génère
 4. Compléter les placeholders des événements du week-end écoulé ([VAINQUEUR], [RÉSULTAT]…) : rechercher le résultat réel, fournir le texte final, supprimer/recréer le brouillon concerné.
 5. **Review client** : le cycle est automatisé depuis le 19/08/2026 — le vendredi matin, l'action « Review hebdo client » génère les fichiers de la semaine suivante et la routine « Review — préparation du vendredi » les dépose dans le dossier Drive permanent de chaque client (`reviews/config.json`) ; le mail se compose le lundi matin (les brouillons du vendredi ne passent pas le week-end) et part si opt-in ; le CR redescend `reviews/etat/` (publiés, à corriger, refusés, en attente). Séquence complète : `recaps/routine-cr-client.md` ; détail technique : `references/review-hebdo.md`.
 6. Rendre compte : posts ajoutés par compte, placeholders complétés, photos à attacher, contenus recréés après suppression.
-7. **Veille trends** : rechercher sur le web les trends/formats/sons de la semaine (Instagram Reels, TikTok), filtrer celles adaptables à chaque compte sans dénaturer la marque, et proposer 1-2 adaptations concrètes par compte (script via reel-script). Voir `references/bonnes-pratiques-cm.md`.
+7. **Veille trends : TOUS LES JOURS depuis le 18/11/2026** (tâche locale `veille-trends-quotidienne`, 7 h 45) pour Otea Filmakers et OTEA Production, Instagram et LinkedIn : chercher les trends, mèmes, sons et dates des 7 jours, filtrer, fabriquer et créer en brouillon ce qui passe, noter tout dans le journal. Méthode, filtre et journal : `references/veille-trends.md`. Le lundi, relire ce journal au lieu de refaire la veille.
 
 **Capture de trend à tout moment** : quand l'utilisateur signale une trend (message, vocal transcrit, lien, description), immédiatement : 1) l'évaluer avec les critères de bonnes-pratiques-cm.md, 2) proposer son adaptation pour chaque compte pertinent (script/légende prêts), 3) planifier les posts validés via bulk_schedule_posts dans la semaine (les trends se périment en jours), 4) si c'est un enseignement durable (« ce format marche »), l'ajouter à la mémoire et aux bonnes pratiques.
 
@@ -80,6 +80,16 @@ composée **plein cadre 1080×1920** avec le texte incrusté en ffmpeg par-dessu
 Jamais une carte typographique seule, jamais une photo de banque, jamais une
 vidéo logée dans une vignette, jamais un `zoompan` seul. Process complet et
 pièges mesurés : `.claude/memories/story-video-plein-cadre.md`.
+
+**Crédit photographe : contrôle obligatoire avant CHAQUE création (rappel de Maxime, 24/11/2026).**
+Dès qu'un post, un carrousel, un reel ou une story utilise une photo dont le nom contient
+`HOME-SANFAUTE` (Jean-Philippe Homé-Sanfaute), il est crédité et tagué, sur tous les réseaux,
+y compris dans les posts écrits à la main et ceux des tâches planifiées. Pas d'exception : il le
+réclame à chaque oubli. `python3 scripts/credits.py <fichiers des médias>` donne la ligne à poser
+en fin de légende, avant les hashtags : Instagram/Facebook `Photos : @homesanfaute_photography` ;
+LinkedIn `Photos : @Jean-Philippe Homé-Sanfaute`, tag à poser dans LinkedIn (un @ envoyé par
+Metricool reste du texte : le signaler à Maxime dans le récap) ; story = sticker mention
+@homesanfaute_photography, à rappeler dans le brouillon. Un post sans ce crédit n'est pas créé.
 
 ## Étape 5 — Écriture
 

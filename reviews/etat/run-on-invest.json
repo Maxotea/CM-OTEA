@@ -229,6 +229,42 @@
       "type": "Story",
       "resultat": "publication programmée (version 430039357)",
       "post_id": 430039357
+    },
+    "2026-12-02T08:00:00|402279886": {
+      "quand": "2026-11-18T13:19:30",
+      "type": "Carrousel (6 visuels)",
+      "resultat": "publication programmée (version 432821757)",
+      "post_id": 432821757
+    },
+    "2026-12-04T08:00:00|402279977": {
+      "quand": "2026-11-20T13:27:47",
+      "type": "Post",
+      "resultat": "publication programmée (version 435571117)",
+      "post_id": 435571117
+    },
+    "2026-12-07T08:00:00|402280035": {
+      "quand": "2026-11-23T15:10:46",
+      "type": "Post",
+      "resultat": "publication programmée (version 438940058)",
+      "post_id": 438940058
+    },
+    "2026-12-02T12:00:00|438231254": {
+      "quand": "2026-11-23T15:10:47",
+      "type": "Story",
+      "resultat": "publication programmée (version 438940101)",
+      "post_id": 438940101
+    },
+    "2026-12-04T12:00:00|438231263": {
+      "quand": "2026-11-23T15:10:49",
+      "type": "Story",
+      "resultat": "publication programmée (version 438940143)",
+      "post_id": 438940143
+    },
+    "2026-12-07T12:00:00|440691356": {
+      "quand": "2026-11-25T00:58:49",
+      "type": "Story",
+      "resultat": "publication programmée (version 441118187)",
+      "post_id": 441118187
     }
   }
 }

@@ -1,5 +1,91 @@
 # Run On Invest (R.O.I.) — fiche client (onboardé 03/08/2026)
 
+## 🎨 CHARTE V3 « TERRACOTTA » · validée en réunion le 19/11/2026 · FAIT FOI (mise à jour CM du 24/11/2026)
+
+Remplace le kit V2.1 (Blaze, Écru, Space Mono) décrit plus bas, qui n'est plus qu'un historique.
+Source : `~/CLAUDE CODE/run-on-invest/charte/` (HTML + PDF envoyé aux associés le 19/11) et
+l'artifact « Charte R.O.I. ». Tout visuel, carrousel, story ou vidéo créé à partir d'aujourd'hui
+suit ce bloc ; les visuels déjà programmés en Blaze partent tels quels (voir « Reste à faire »).
+
+**Couleurs** (proportions de la charte)
+| Nom | Hex | Part | Usage |
+|---|---|---|---|
+| Terracotta | `#B5412B` | 50 % | grands aplats, slide CTA, carton final des vidéos |
+| Terracotta clair | `#D9573C` | | accent sur fond Encre ou sur photo voilée (mots en accent, filet, flèche) |
+| Encre | `#111111` | 30 % | fonds, voile des photos |
+| Craie | `#EFEDE8` | 15 % | fond clair, texte sur Encre, sur photo et sur Terracotta |
+| Béton | `#8C877E` | 5 % | texte secondaire |
+- Texte Craie sur Terracotta, **jamais Encre sur Terracotta**.
+- La seule couleur d'une image R.O.I. est le Terracotta : **les photos et les vidéos sont en noir et blanc**.
+
+**Typographie** : Archivo et rien d'autre. Titres Archivo Expanded Black, capitales, interlettrage −3,5 %.
+Texte Archivo 400/500. Repères (horaires, distances, lieux) Archivo 600 en petites capitales espacées.
+Space Mono est retirée. Fichiers dans `fonts/archivo/` (Archivo SemiBold encore absent : les repères
+sortent en Archivo Regular en attendant, `scripts/themes.json` le prend dès qu'il est déposé).
+
+**Photo** : noir et blanc contrasté, avec du grain. Contre-jour, silhouettes, gens de dos.
+Avant la première édition : images générées, **sans aucune personne identifiable**, déclarées
+« contenu IA » sur Instagram (`isAiGenerated: true`). Dès la première édition, les vraies photos les
+remplacent avec le même traitement. Le passage en N&B est automatique dans `carrousel.py` et
+`story-photo.py` (`fond.noir_et_blanc: true` du thème) : on garde les originaux en couleur.
+
+**Logo et signature** : la charte V3 contient un nouveau logo et une nouvelle signature, validés
+le 19/11/2026. ⛔ **Rien de public avant le dépôt du logo à l'INPI** (charte §08), et ce dépôt est
+public : ils ne sont ni décrits ni versés ici. Le kit (PNG + SVG en Terracotta, Craie, Encre,
+symbole, avatars) est sur le Mac de Maxime dans `~/CLAUDE CODE/run-on-invest/logo-cm/`, la
+charte privée dans `~/CLAUDE CODE/run-on-invest/charte/`. Tant que le dépôt INPI n'est pas
+confirmé (Elodie, depuis le 23/11/2026), les visuels publics gardent « R.O.I. » composé en Archivo
+Expanded Black et la signature « On court d'abord. On parle ensuite. ».
+
+**Ton** (charte §07) : tutoiement toujours, phrases courtes, du concret. Légendes en français. Un emoji maximum, cinq hashtags maximum. « Invest » = du temps et de
+l'attention, jamais une promesse d'affaires. Interdits : « networking premium », « écosystème »,
+« disruptif », vocabulaire de club fermé, jargon d'initié (VMA, seuil, fractionné), vouvoiement,
+tiret cadratin. Trois piliers : l'effort crée le lien, zéro pitch, la régularité paie.
+
+**Ce qu'on peut dire** (charte §08, inchangé depuis la décision Q10 du 12/10) : lieu publiable
+(course à La Défense, échange à la Plénitude Arena). Dates, horaires, jauge, prix, Early Bird,
+fréquence, lien d'inscription, application : verrouillés. Partenaires : rien tant que ce n'est pas
+signé et validé pour annonce.
+
+## 🎬 VIDÉOS · Higgsfield ou Artlist, ultra réaliste et cinématographique (Maxime, 24/11/2026)
+
+Les nouveaux contenus vidéo de R.O.I. se fabriquent avec **Higgsfield** ou **Artlist** (génération
+image puis image vers vidéo, et banque Artlist 4K), au niveau des films déjà livrés. La vidéo passe
+avant le carrousel et la story (règle générale de Maxime du 23/11).
+
+**Référence de rendu** : le film partenaires charte V3 du 24/11/2026
+(`~/Downloads/ROI-film-partenaires-charteV3-16x9.mp4`, 42 s, privé) : fond Encre, titres Archivo Expanded
+Black en Craie, plans N&B contrastés à grain, carton final en aplat Terracotta. Le teaser
+« avant-première » du 17/11 (`~/Movies/ROI-teaser-entrepreneurs/`) est sur l'ancienne DA (serif,
+couleur) : ne plus le prendre comme modèle de look ; ses 8 plans Artlist 4K de La Défense
+(`ARTLIST/`) restent réutilisables, passés en N&B.
+
+**Prompt image verrouillé** (anglais, seul le sujet change) :
+> Cinematic photograph, shot on ARRI Alexa 35, 35mm anamorphic lens, La Défense business district
+> near Paris at sunrise, [SUJET], seen from behind or as backlit silhouettes, faces not visible,
+> long shadows, low golden light, shallow depth of field, photorealistic, subtle 35mm film grain,
+> no text, no signage, no logos, no brand names.
+
+Sujets qui marchent : escaliers et parvis entre les tours, passerelles vitrées, reflets dans les
+façades, chaussures au ras du sol, coureurs de dos qui remontent vers l'Arche, deux personnes côte à
+côte. À proscrire : visage net ou reconnaissable, enseigne ou lettrage (les modèles inventent de
+fausses lettres, incident des plans l et j d'octobre), coureur torse nu, logo de marque, skyline
+qui ne ressemble pas à La Défense (plans g et k refusés en octobre).
+
+**Image vers vidéo** : 5 s, mouvement de caméra lent (travelling ou push-in), cadrage verrouillé dans
+le prompt. On contrôle la première et la dernière frame et on regarde le plan en entier : silhouette
+qui se déforme, personne qui sort du cadre ou visage qui se forme = plan refusé (incidents s4, s7 et g
+du 13/10). Coût estimé et solde de crédits vérifiés avant chaque lot (plancher Higgsfield fixé par Maxime).
+
+**Finition** : génération en couleur, passage en N&B au montage (contraste et grain, par exemple
+ffmpeg `hue=s=0,eq=contrast=1.25,noise=alls=10:allf=t`), titres Archivo Expanded Black Craie,
+accents Terracotta clair, carton final Terracotta avec texte Craie. Reels : structure 15 à 45 s
+(accroche sous 2 s, un seul CTA « écris-nous en message privé »), musique Artlist posée au montage.
+Stories : muettes (`-an`). Chaque vidéo générée part avec la case « contenu IA ».
+Vrais rushs OTEA : seulement avec l'accord des personnes reconnaissables.
+
+---
+
 ## ⚙️ PUBLICATION AUTOMATIQUE · 21/10/2026 (décision Maxime)
 
 « Oui, passe R.O.I. en auto. » La relève (`validation_auto: true` dans
@@ -16,9 +102,9 @@ posée dans Instagram. On continue de tout créer en brouillon.
 ## Identité
 - **Nom complet : Run On Investment** (sigle R.O.I.), confirmé par Maxime le 27/11/2026. « Run On Invest » est une erreur : ne plus l'écrire, sauf dans le handle Instagram @runoninvest, qui ne change pas. Le logo déposé à l'INPI porte « RUN ON INVESTMENT » sous les lettres, dans l'image (marque figurative, demande d'Elodie Pereira du 19/11/2026).
 - blogId Metricool : **6636615** (l'ancien « brand sans nom » de la passation — mystère résolu)
-- Réseaux : **Instagram uniquement** (@runoninvest). Logo posé dans Metricool en août.
+- Réseaux : Instagram (@runoninvest) et page LinkedIn connectés ; plus rien sur LinkedIn depuis le 12/10/2026. Logo posé dans Metricool en août (ancien logo : à changer après le dépôt INPI).
 - Concept : course + rencontre **réservée aux entrepreneurs et indépendants** — 5 ou 10 km à son rythme, puis un vrai temps d'échange. Ni club de running, ni afterwork.
-- Signature : *On court d'abord. On parle ensuite.* (sur visuels : *Courir d'abord. Parler ensuite.*)
+- Signature publique : *On court d'abord. On parle ensuite.* (sur visuels : *Courir d'abord. Parler ensuite.*). Nouvelle signature (charte privée) après le dépôt INPI seulement.
 - Descripteur verrouillé au logo : COURSE & NETWORKING — ENTREPRENEURS
 
 ## Ligne éditoriale
@@ -27,7 +113,7 @@ posée dans Instagram. On continue de tout créer en brouillon.
 - **Interdits** : « networking premium », « écosystème », « disruptif », vocabulaire de club fermé, promesses de business, jargon sportif d'initié (VMA, seuil, fractionné), vouvoiement.
 - Exemple validé à imiter : « Samedi, 8h30. 5 ou 10 km. Puis un petit-déj où personne ne pitche. 30 places, c'est tout. »
 
-## DA (typographique par design — les cartes typo sont l'identité, pas un pis-aller)
+## DA du kit V2.1 (HISTORIQUE, remplacée par la charte V3 du 19/11/2026 en tête de fiche)
 - Couleurs : Blaze `#FF4A17` (accent unique) · Encre `#111111` · Écru `#EDE7DD` (fond défaut) · Craie `#F7F4EF` · Béton `#8C877E` · Braise `#D93A0E` (rare). Équilibre 55 % Écru / 30 % Encre / 15 % Blaze.
 - 3 familles de visuels jamais mélangées : fond Écru / fond Encre / aplat Blaze.
 - Contraste : jamais de Blaze en petit corps sur Écru ; l'orange = aplat, gros titre ≥40 px, ou texte sur Encre.
@@ -220,3 +306,88 @@ Journaux complets : scratchpad de la session, `relance/` (état, exécution, ani
   LinkedIn (à garder, archiver ou supprimer) et les publications en ligne qui contredisent Q10 ; 394314653 (18/11,
   « sort tout seul au 4e km ») à reprendre avant le 15/11 ; carrousel A4 non branché (394204763 toujours au 21/10) ;
   7 libellés de stories avec un tiret cadratin ; registre publicitaire vide pour ce client.
+
+## Décembre refait en charte V3 (24/11/2026, demande de Maxime)
+- 16 contenus de Metricool repassés en N&B Terracotta, mêmes textes, mêmes dates, même mode :
+  5 carrousels (02, 09, 16, 23, 30/12), 9 posts image (04, 07, 11, 14, 18, 21, 25, 28/12, 01/01),
+  2 stories vidéo (02 et 04/12, 12:00). Les 3 posts et 2 stories des 02, 04 et 07/12 restent en
+  publication automatique, les 11 autres en brouillon. « Contenu IA » coché partout (décision Q12).
+- Sources : `carrousels/run-on-invest/2026-12-*.json`, `posts/run-on-invest/2026-12.json`
+  (`scripts/post-photo.py`), `posts/run-on-invest/stories-2026-12.json`.
+- Stories : vidéos i2v d'octobre réutilisées sans crédit (arche k large bb691351, escalier f
+  af03059e coupé à 80 images car un coureur se déforme ensuite), N&B + grain + calque
+  `story-photo.py`, muettes. En publication automatique, Metricool refuse un texte sur une story
+  Instagram seule : le libellé interne « Story R.O.I. · … » a été retiré.
+- Photos utilisées : b, f, j, k, l du manifeste. g reste refusée (contraste et skyline).
+
+- Fin novembre refaite le même soir : posts des 25, 27 et 30/11 (`posts/run-on-invest/2026-11-fin.json`)
+  et leurs stories (`posts/run-on-invest/stories-2026-11-fin.json`), toujours en publication
+  automatique. Story du 25/11 sur un i2v neuf de la passerelle j (job bf469b86, 7,5 crédits).
+  i2v neuf de l'aube b (job 4aae1a78) écarté : ses coureurs sont en bas du cadre, sous le voile
+  du texte ; à réserver à une mise en page avec le texte en haut. Story du 27/11 sur l'escalier f,
+  du 30/11 sur l'arche k.
+
+## Stories de décembre créées (24/11/2026, demande de Maxime)
+- 11 stories vidéo muettes en brouillon, lun/mer/ven 12:00 du 07 au 30/12, une par post du jour
+  (`posts/run-on-invest/stories-2026-12-suite.json`).
+- Plans : 10 photos Soul Cinema générées (prompt de la fiche, coureurs dans la moitié haute,
+  texte dessous), 9 animées en kling3_0_turbo. Écartées : plan 7 (logos inventés sur les sweats),
+  plan 6 brume (ciel blanc derrière l'en-tête, illisible, le N&B ré-étire tout assombrissement).
+  Réemplois : passerelle j (16/12), arche k (18/12), escalier f (30/12).
+- Leçon de mise en page : la story garde le haut (en-tête) et la moitié basse (texte) sous voile.
+  Générer les plans avec le sujet entre 15 % et 50 % de la hauteur, ciel pas trop clair.
+
+## Janvier 2027 préparé (25/11/2026, demande de Maxime)
+- 25 brouillons Instagram vérifiés : 12 posts à 08:00 (lun, mer, ven du 04 au 29/01, carrousels le
+  mercredi) et 13 stories vidéo muettes à 12:00 (01/01 puis lun, mer, ven). Le post du 01/01 était
+  déjà en place. Sources : `posts/run-on-invest/2027-01.json` (légendes dans `caption`),
+  `carrousels/run-on-invest/2027-01-*.json`, `posts/run-on-invest/stories-2027-01.json`.
+- Accroches du mois : rentrée, Épiphanie (R.O.I. décodé lettre par lettre), deuxième vendredi de
+  janvier, vœux sans pitch, réflexes d'hiver, Blue Monday (18/01, présenté comme une invention de
+  pub), règles pour rencontrer sans pitcher, « c'est pour toi si ».
+- Fonds : les photos Soul Cinema des stories de décembre entrent au manifeste (m0, m1, m2, m3, m5,
+  m8, m9 ; 4 brume, 6 et 7 écartées) pour varier les posts.
+- Stories : 2 plans neufs animés (escalier à deux, job 0c7401ca, éclairci gamma 1,8 au montage ;
+  deux silhouettes à la rambarde, job 9e753173), les 11 autres réemploient les vidéos de décembre
+  à 14 jours d'écart au moins. 7 photos générées, 3 refusées (coureurs sous le voile, tours qui ne
+  ressemblent pas à La Défense), 2 refusées par le contrôle de lisibilité (bleu nuit uniforme : le
+  N&B auto-contrasté ne tient pas l'accent même au voile maximal). Environ 16 crédits.
+- Piège : `post-photo.py` ne mesure pas la largeur du titre. Un mot long (« RECOMMENCER »,
+  « CONVERSATIONS ») sort du cadre en 4:5 ; regarder la planche avant d'héberger.
+
+## Février 2027 préparé (25/11/2026, demande de Maxime)
+- 24 brouillons Instagram : 12 posts à 08:00 (lun, mer, ven du 01 au 26/02, carrousels le
+  mercredi) et 12 stories vidéo muettes à 12:00. Sources : `posts/run-on-invest/2027-02.json`,
+  `carrousels/run-on-invest/2027-02-*.json`, `posts/run-on-invest/stories-2027-02.json`.
+- Accroches : février 2027 tient en 4 semaines pile (lundi 1er au dimanche 28), un message de
+  moins une sortie de plus, I comme Invest (écouter), Saint-Valentin tournée vers le binôme de
+  course, mi-février, La Défense avant les bureaux, « fais court », les matins reviennent (le jour
+  se lève plus d'une heure plus tôt qu'au début de janvier). Carrousels : parler en courant, ce
+  qu'on gagne à courir à plusieurs, 4 phrases laissées au vestiaire, checklist de la première sortie.
+- Photos : 8 générées le 25/11, 4 retenues au manifeste (fe0, fe1, fe2, fe6). Écartées : profil
+  à moitié visible (3), coureurs sous le voile (4, 5), plan trop sombre (7). fe2 n'a pas la
+  « matière » requise en bas de cadre pour un carrousel : post seul uniquement.
+- Stories : 4 plans neufs animés (fe0, fe1, fe2, fe6), 8 réemplois de décembre et janvier à plus
+  de 14 jours.
+- Piège : un titre entre guillemets court (« Tu as une carte ? ») laisse « ? » seul à la ligne.
+  Le renderer coupe aussi sur l'espace insécable : raccourcir la phrase.
+
+## Mars 2027 préparé (25/11/2026, demande de Maxime)
+- 28 brouillons Instagram : 14 posts à 08:00 (lun, mer, ven du 01 au 31/03, 5 carrousels le
+  mercredi) et 14 stories vidéo muettes à 12:00. Sources : `posts/run-on-invest/2027-03.json`,
+  `carrousels/run-on-invest/2027-03-*.json`, `posts/run-on-invest/stories-2027-03.json`.
+- Repères vérifiés : printemps le samedi 20/03, Pâques et passage à l'heure d'été le dimanche
+  28/03 (post du lundi de Pâques 29/03), fin du premier trimestre le 31/03. Les brouillons des 29
+  et 31/03 sont créés en +02:00.
+- Photos : 12 générées le 25/11, 5 retenues au manifeste (ma1, ma4, ma8, ma9, ma11). Leçon : dire
+  « dans le tiers haut du cadre, vers 25 % de la hauteur », sinon le modèle pose les coureurs
+  vers 60 % et ils passent sous le voile. Écartée aussi : un panneau à fausses lettres (ma10).
+- Stories : 3 plans neufs animés (ma1 rampe, ma8 marches coupé à 60 images ralenti 1,6 car les
+  coureurs disparaissent ensuite, ma9 passerelle), 11 réemplois. ma4 animé refusé (le coureur sort
+  du cadre et un autre apparaît), ma11 et la rambarde n3 refusées pour le 22/03 par le contrôle de
+  lisibilité (ciel clair sous le registre).
+
+## Reste à faire
+- Après le dépôt INPI : nouvel avatar Instagram et LinkedIn, nouveau logo sur les visuels et
+  nouvelle signature (kit dans `~/CLAUDE CODE/run-on-invest/logo-cm/`), puis verser le kit ici.
+- Déposer `Archivo-SemiBold.ttf` (Google Fonts, OFL) dans `fonts/archivo/` pour les repères en 600.

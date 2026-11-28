@@ -505,6 +505,72 @@
       "type": "Story",
       "resultat": "publication programmée (version 430039051)",
       "post_id": 430039051
+    },
+    "2026-12-01T12:00:00|406450942": {
+      "quand": "2026-11-17T13:44:12",
+      "type": "Post",
+      "resultat": "publication programmée (version 431471240)",
+      "post_id": 431471240
+    },
+    "2026-12-02T12:00:00|402271562": {
+      "quand": "2026-11-18T13:19:22",
+      "type": "Carrousel (8 visuels)",
+      "resultat": "publication programmée (version 432821551)",
+      "post_id": 432821551
+    },
+    "2026-12-04T12:00:00|402268804": {
+      "quand": "2026-11-20T13:27:43",
+      "type": "Post",
+      "resultat": "publication programmée (version 435571043)",
+      "post_id": 435571043
+    },
+    "2026-12-07T12:00:00|402270412": {
+      "quand": "2026-11-23T15:10:34",
+      "type": "Post",
+      "resultat": "publication programmée (version 438939719)",
+      "post_id": 438939719
+    },
+    "2026-12-01T10:00:00|438230853": {
+      "quand": "2026-11-23T15:10:35",
+      "type": "Story",
+      "resultat": "publication programmée (version 438939762)",
+      "post_id": 438939762
+    },
+    "2026-12-02T10:00:00|438231087": {
+      "quand": "2026-11-23T15:10:37",
+      "type": "Story",
+      "resultat": "publication programmée (version 438939804)",
+      "post_id": 438939804
+    },
+    "2026-12-03T10:00:00|438231095": {
+      "quand": "2026-11-23T15:10:38",
+      "type": "Story",
+      "resultat": "publication programmée (version 438939840)",
+      "post_id": 438939840
+    },
+    "2026-12-04T10:00:00|438231105": {
+      "quand": "2026-11-23T15:10:39",
+      "type": "Story",
+      "resultat": "publication programmée (version 438939869)",
+      "post_id": 438939869
+    },
+    "2026-12-05T10:00:00|438231119": {
+      "quand": "2026-11-23T15:10:41",
+      "type": "Story",
+      "resultat": "publication programmée (version 438939914)",
+      "post_id": 438939914
+    },
+    "2026-12-06T10:00:00|438231135": {
+      "quand": "2026-11-23T15:10:42",
+      "type": "Story",
+      "resultat": "publication programmée (version 438939958)",
+      "post_id": 438939958
+    },
+    "2026-12-09T12:00:00|402271599": {
+      "quand": "2026-11-25T14:48:38",
+      "type": "Carrousel (8 visuels)",
+      "resultat": "publication programmée (version 441847038)",
+      "post_id": 441847038
     }
   }
 }

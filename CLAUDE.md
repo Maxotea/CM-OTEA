@@ -81,8 +81,9 @@ versionnées dans `.claude/memories/` pour survivre à tout changement de poste.
    jamais `autoPublish`). Maxime valide lui-même dans l'interface. Toute code
    action qui crée du contenu doit vérifier le `draft` après création.
    Exceptions : OTEA Production et Otea Filmakers (07/10/2026), dont Maxime
-   est le client, puis Pierre Huiban et Run On Invest (21/10/2026, décision
-   de Maxime : Pierre ne validait pas). Le contenu y est créé en brouillon,
+   est le client, puis Run On Invest (21/10/2026). Pierre Huiban, passé en
+   automatique le 21/10, est en OFF total depuis le 26/11/2026 : plus rien
+   ne se crée ni ne se publie sur son compte. Le contenu y est créé en brouillon,
    puis la relève GitHub le passe en publication automatique
    (`validation_auto`). Run On Invest porte `contenu_ia` : la mention
    « contenu IA » d'Instagram est cochée d'office.
@@ -134,6 +135,8 @@ versionnées dans `.claude/memories/` pour survivre à tout changement de poste.
 6. **Créditer le photographe.** Toute photo de Jean-Philippe Homé-Sanfaute (fichiers
    `HOME-SANFAUTE-*`, champ `credit` à son nom) le cite dans le post, avec son compte
    Instagram : ligne `Photos : @…` en fin de légende (sur LinkedIn : `Photos : @Jean-Philippe Homé-Sanfaute`, tag choisi dans la liste), sticker mention en story.
+   Instagram : `Photos : @homesanfaute_photography`. Contrôle avant chaque création, posts écrits à la
+   main et tâches compris : `python3 scripts/credits.py <fichiers>` (rappel de Maxime du 24/11/2026).
    `scripts/carrousel.py` la pose d'office ; son compte vit dans `photos/photographes.json`.
    → `.claude/memories/credit-photographe-home-sanfaute.md`
 
