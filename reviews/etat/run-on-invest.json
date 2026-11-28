@@ -265,6 +265,12 @@
       "type": "Story",
       "resultat": "publication programmée (version 441118187)",
       "post_id": 441118187
+    },
+    "2026-11-29T10:00:00|445839845": {
+      "quand": "2026-11-28T22:32:50",
+      "type": "Carrousel (6 visuels)",
+      "resultat": "publication programmée (version 445884320)",
+      "post_id": 445884320
     }
   }
 }
