@@ -8,10 +8,15 @@ jeu n'est pas encore en ligne, et ce compte publie tout seul. On programme dès 
 Le jeu ne se joue plus en commentaire. On s'inscrit sur une page avec son email, son jour et son
 heure de course. Chaque inscrit reçoit un lien personnel : **chaque pote inscrit avec ce lien lui
 donne une chance en plus**. C'est le même moteur que « tague un ami », sauf que chaque ami laisse
-son adresse. Outil : dépôt RECMYRUN, page `/jeu/hyrox-paris`, onglet Jeu de l'espace admin.
+son adresse.
 
-- Lot : ton film de course à l'HYROX de Paris, tourné et monté par Otea Filmakers. **À confirmer
-  par Maxime** (un lot ne s'invente jamais).
+**Décision de Maxime du 30/11/2026 : tout se fait sur oteafilmakers.com.** L'idée Rec my Run est
+abandonnée. Le parrainage est à greffer sur le site en ligne, qui a déjà la réservation et le
+mini-jeu « Fais ton HYROX en 20 secondes » (code CHRONO10). Le code de ce site n'est dans aucun
+dépôt accessible le 30/11 : c'est le point bloquant.
+
+- Lot : ton film de course à l'HYROX de Paris, tourné et monté par Otea Filmakers. Confirmé par
+  Maxime le 30/11/2026.
 - Fin des inscriptions : jeudi 10 décembre, 23h59. Tirage : vendredi 11 décembre. Course : du 12
   au 20 décembre.
 - Partout où il est écrit `[LIEN DU JEU]`, mettre l'adresse réelle une fois le site en ligne.
@@ -102,7 +107,7 @@ décale le début, pas la fin.
 | Jeu. 3/12, 12h | COMMENT ÇA MARCHE · 1. Tu t'inscris. 2. Tu reçois ton lien. 3. Chaque pote inscrit = une chance en plus. |
 | Ven. 4/12, 12h | DEPUIS LONDRES · Aujourd'hui l'HYROX de Londres. Dans huit jours, Paris. Ton film se gagne ici. |
 | Sam. 5/12, 12h | CE QUE TU GAGNES · Ton film de course, de l'échauffement à l'arrivée. Prêt à poster. |
-| Dim. 6/12, 12h | `[CHIFFRE RÉEL]` INSCRITS · Le premier a déjà `[N]` chances. Et toi ? (chiffres lus dans l'onglet Jeu) |
+| Dim. 6/12, 12h | `[CHIFFRE RÉEL]` INSCRITS · Le premier a déjà `[N]` chances. Et toi ? (chiffres réels lus dans la liste des inscrits) |
 | Lun. 7/12, 12h | TON GROUPE D'ENTRAÎNEMENT · Envoie ton lien dans le WhatsApp de ta salle. Une chance par inscrit. |
 | Mar. 8/12, 12h | J-2 · Plus que deux jours pour t'inscrire. |
 | Mer. 9/12, 12h et 20h | J-1 · Demain 23h59, c'est fini. Tu as partagé ton lien ? |
@@ -127,13 +132,12 @@ Tu cours l'HYROX de Paris ? Ton film se gagne en ce moment : inscription avec le
   lien de réservation. C'est lui qui convertit ceux qui n'ont pas gagné.
 - Les inscrits qui ont coché « recevoir les offres » peuvent recevoir un mail avec le lien de
   réservation. Les autres ne sont contactés que pour le jeu.
-- Le tirage se fait dans l'onglet Jeu (bouton « Tirer au sort »), chaque chance compte.
-  `scripts/tirage-concours.py` ne sert pas pour ce jeu.
+- Le tirage compte une chance par inscrit, plus une par pote inscrit avec son lien.
 
 ## Avant de programmer, vérifier
 
 1. La page du jeu répond et le lien de bio y mène.
-2. Le lot est confirmé par Maxime.
+2. Le parrainage fonctionne sur oteafilmakers.com (lien personnel, chance en plus par inscrit).
 3. Les rushs ou photos sont choisis par Maxime, athlètes déjà validés seulement, crédit
    `Photos : @homesanfaute_photography` si une photo `HOME-SANFAUTE` sert.
 4. Chaque story porte le bandeau du lien personnel et son sticker lien.

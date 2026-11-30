@@ -193,10 +193,11 @@ Journaux complets : scratchpad de la session, `relance/` (état, exécution, ani
 
 Nouveau principe demandé par Maxime : le jeu ne se joue plus en commentaire mais sur une page
 d'inscription (email, jour et heure de course), avec un lien personnel et une chance en plus par
-pote inscrit. Outil dans le dépôt RECMYRUN (`/jeu/hyrox-paris`, onglet Jeu). Fin le 10/12 à 23h59,
+pote inscrit. Tout se fait sur oteafilmakers.com (décision du 30/11 : l'idée Rec my Run est
+abandonnée), le parrainage reste à greffer sur le site en ligne. Lot confirmé. Fin le 10/12 à 23h59,
 tirage le 11/12. Reel de lancement, légendes Instagram et TikTok, stories jour par jour et points à
 trancher : `plans/otea/2026-12-jeu-parrainage-hyrox-paris.md`. Rien n'est créé dans Metricool tant
-que la page n'est pas en ligne et que le lot n'est pas confirmé.
+que le parrainage ne fonctionne pas sur le site.
 
 ## Jeu concours HYROX Paris (04/11 au 11/11/2026)
 
