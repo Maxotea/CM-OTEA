@@ -189,6 +189,16 @@ Journaux complets : scratchpad de la session, `relance/` (état, exécution, ani
 ## Rendez-vous mensuel
 - **Récap photo du mois** (demande de Maxime, 22/10/2026) : chaque dernier jour du mois à 18:00, un carrousel de 6 à 10 vraies photos du mois, « je », tutoiement, intime, Instagram seul. Préparé le 28 par la tâche Cowork `recap-photo-mois`, publié par la relève. Aucune personne d'autre que Maxime.
 
+## Jeu avec parrainage, HYROX de Paris (préparé le 30/11/2026, pas encore programmé)
+
+Nouveau principe demandé par Maxime : le jeu ne se joue plus en commentaire mais sur une page
+d'inscription (email, jour et heure de course), avec un lien personnel et une chance en plus par
+pote inscrit. Tout se fait sur oteafilmakers.com (décision du 30/11 : l'idée Rec my Run est
+abandonnée), le parrainage reste à greffer sur le site en ligne. Lot confirmé. Fin le 10/12 à 23h59,
+tirage le 11/12. Reel de lancement, légendes Instagram et TikTok, stories jour par jour et points à
+trancher : `plans/otea/2026-12-jeu-parrainage-hyrox-paris.md`. Rien n'est créé dans Metricool tant
+que le parrainage ne fonctionne pas sur le site.
+
 ## Jeu concours HYROX Paris (04/11 au 11/11/2026)
 
 Post publié le 04/11 à 18h30, parti sans la mécanique de partage. Corrigé le soir même : les six
