@@ -385,6 +385,12 @@
       "type": "Post",
       "resultat": "publication programmée (version 448946340)",
       "post_id": 448946340
+    },
+    "2026-12-16T18:00:00|407619483": {
+      "quand": "2026-12-03T12:47:49",
+      "type": "Carrousel (7 visuels)",
+      "resultat": "publication programmée (version 452496823)",
+      "post_id": 452496823
     }
   }
 }
