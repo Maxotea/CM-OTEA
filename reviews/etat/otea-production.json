@@ -679,6 +679,24 @@
       "type": "Story",
       "resultat": "publication programmée (version 457981926)",
       "post_id": 457981926
+    },
+    "2026-12-23T12:00:00|402271688": {
+      "quand": "2026-12-09T18:16:06",
+      "type": "Carrousel (8 visuels)",
+      "resultat": "publication programmée (version 461274509)",
+      "post_id": 461274509
+    },
+    "2026-12-15T08:30:00|460473652": {
+      "quand": "2026-12-09T18:16:07",
+      "type": "Carrousel (5 visuels)",
+      "resultat": "publication programmée (version 461274531)",
+      "post_id": 461274531
+    },
+    "2026-12-15T18:00:00|460473661": {
+      "quand": "2026-12-09T18:16:08",
+      "type": "Carrousel (5 visuels)",
+      "resultat": "publication programmée (version 461274556)",
+      "post_id": 461274556
     }
   }
 }
