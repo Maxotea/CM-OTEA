@@ -76,7 +76,12 @@ PLACEHOLDER = re.compile(r"\[[A-ZÀ-Ü0-9][A-ZÀ-Ü0-9 +/'-]*\]")
 TIRET = re.compile(r"[—–]|--")
 # Note de production laissée dans une légende (« 🎬 À tourner : … ») : le visuel attaché
 # n'est qu'un provisoire, la vidéo reste à tourner. Jamais publié en automatique.
-NOTE_INTERNE = re.compile(r"à tourner\s*:|a tourner\s*:|\[à faire\]|todo", re.IGNORECASE)
+NOTE_INTERNE = re.compile(r"à tourner\s*:|a tourner\s*:|\[à faire\]|todo"
+                          # Gabarit en minuscules, que PLACEHOLDER (majuscules seules) laisse
+                          # passer : « [Ce que j'ai vécu : à compléter] » est parti armé le
+                          # 20/12/2026 sur Otea Filmakers, rattrapé par la routine du 07/12.
+                          r"|\[[^\]\n]*\b(?:à|a) (?:compl[ée]ter|confirmer|remplir|préciser|preciser)\b[^\]\n]*\]",
+                          re.IGNORECASE)
 PARIS = ZoneInfo("Europe/Paris")
 # Validation automatique : jusqu'où on regarde devant, et la marge avant publication
 # (un post à moins de 30 minutes n'est plus touché, Metricool pourrait le publier deux fois).
