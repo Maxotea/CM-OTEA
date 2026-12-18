@@ -568,6 +568,9 @@ def render_spec(path, themes, check_only=False):
     slides = spec["slides"]
     out = ROOT / "medias" / spec["client"] / "carrousels" / spec["slug"]
 
+    # Défini pour les deux branches : la légende s'en sert plus bas (crédit photographe).
+    # Sans lui, le style « educatif » plantait en UnboundLocalError.
+    fonds = None
     if spec.get("style") == "educatif":
         import carrousel_educatif
 
