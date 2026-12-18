@@ -61,6 +61,9 @@ def test_reseaux_du_abrege_et_tolere_l_inconnu():
     ("Résultat : [À COMPLÉTER]", True),
     ("[STAT] % des golfeurs", True),
     ("un [lien] en minuscules n'est pas un placeholder", False),
+    ("[Jours où je suis sur place : à compléter]", True),
+    ("Photos : [nom du photographe, à confirmer]", True),
+    ("[une date à Compléter]", True),
     ("aucun crochet ici", False),
     ("", False),
 ])

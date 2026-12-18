@@ -150,3 +150,13 @@ dans le scratchpad de la session (`otea-2110/journal-ids.json`).
 
 ## Rendez-vous mensuel
 - **Récap photo du mois** (demande de Maxime, 22/10/2026) : chaque dernier jour du mois à 12:00, un carrousel de 6 à 10 vraies photos du mois (coulisses, tournages, lieux), vouvoiement, « nous », CTA « écrivez-nous en message ». Préparé le 28 par la tâche Cowork `recap-photo-mois`, publié par la relève. Aucun tiers identifiable sans accord noté.
+
+## Vérification des deux semaines, 30/11/2026 (30/11 au 13/12)
+- **Stories du 07 au 13/12** : aucune n'existait. 7 créées en brouillon à 10:00, Instagram et Facebook, même
+  rotation et mêmes mp4 muets que la semaine du 30/11 (ids 447119576, 447119588, 447119594, 447119603, 447119618,
+  447119629, 447119642). La relève les arme. Sticker mention du photographe : impossible par l'API, à poser à la main.
+- **Crédit Homé-Sanfaute sur les carrousels fond photo** : les carrousels du 02/12 (couverture photo 03) et du 09/12
+  (couverture photo 42, shooting du 06/05) partaient sans la ligne de crédit. Ligne ajoutée avant les hashtags,
+  publication automatique conservée (nouveaux ids 447119488 et 447119504). Le carrousel du 16/12 (402271642, encore
+  en brouillon) est à contrôler de la même façon.
+- **11/12** (440490875) : toujours retenu par « [À CONFIRMER DISPONIBILITÉ DU 06/02 AU 22/02] ».
