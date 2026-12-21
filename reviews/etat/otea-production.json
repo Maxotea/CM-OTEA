@@ -769,6 +769,60 @@
       "type": "Carrousel (5 visuels)",
       "resultat": "publication programmée (version 471354527)",
       "post_id": 471354527
+    },
+    "2026-12-29T10:00:00|477834112": {
+      "quand": "2026-12-21T12:12:13",
+      "type": "Story",
+      "resultat": "publication programmée (version 478413046)",
+      "post_id": 478413046
+    },
+    "2026-12-30T10:00:00|477834125": {
+      "quand": "2026-12-21T12:12:14",
+      "type": "Story",
+      "resultat": "publication programmée (version 478413071)",
+      "post_id": 478413071
+    },
+    "2026-12-31T10:00:00|477834138": {
+      "quand": "2026-12-21T12:12:15",
+      "type": "Story",
+      "resultat": "publication programmée (version 478413117)",
+      "post_id": 478413117
+    },
+    "2027-01-01T10:00:00|477834152": {
+      "quand": "2026-12-21T12:12:16",
+      "type": "Story",
+      "resultat": "publication programmée (version 478413156)",
+      "post_id": 478413156
+    },
+    "2027-01-02T10:00:00|477834164": {
+      "quand": "2026-12-21T12:12:18",
+      "type": "Story",
+      "resultat": "publication programmée (version 478413182)",
+      "post_id": 478413182
+    },
+    "2027-01-03T10:00:00|477834180": {
+      "quand": "2026-12-21T12:12:19",
+      "type": "Story",
+      "resultat": "publication programmée (version 478413235)",
+      "post_id": 478413235
+    },
+    "2027-01-01T12:00:00|477834595": {
+      "quand": "2026-12-21T12:12:20",
+      "type": "Post",
+      "resultat": "publication programmée (version 478413265)",
+      "post_id": 478413265
+    },
+    "2026-12-29T08:30:00|477995368": {
+      "quand": "2026-12-21T12:12:21",
+      "type": "Carrousel (5 visuels)",
+      "resultat": "publication programmée (version 478413291)",
+      "post_id": 478413291
+    },
+    "2026-12-29T18:00:00|477995456": {
+      "quand": "2026-12-21T12:12:23",
+      "type": "Carrousel (5 visuels)",
+      "resultat": "publication programmée (version 478413314)",
+      "post_id": 478413314
     }
   }
 }
