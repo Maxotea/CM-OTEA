@@ -68,6 +68,17 @@ def test_placeholder(texte, attendu):
     assert bool(review.PLACEHOLDER.search(texte)) is attendu
 
 
+@pytest.mark.parametrize("texte, attendu", [
+    ("[Ce que j'ai vécu pendant cette course : à compléter]", True),
+    ("Rendez-vous [date à confirmer] au studio", True),
+    ("🎬 À tourner : plan large", True),
+    ("un [lien] en minuscules n'est pas une note", False),
+    ("Il reste des places à compléter cette semaine", False),
+])
+def test_note_interne(texte, attendu):
+    assert bool(review.NOTE_INTERNE.search(texte)) is attendu
+
+
 # ---------------------------------------------------------------- heures
 
 @pytest.mark.parametrize("cellule, attendu", [
