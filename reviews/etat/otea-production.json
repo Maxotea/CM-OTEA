@@ -823,6 +823,18 @@
       "type": "Carrousel (5 visuels)",
       "resultat": "publication programmée (version 478413314)",
       "post_id": 478413314
+    },
+    "2026-12-31T08:30:00|486424164": {
+      "quand": "2026-12-26T11:13:01",
+      "type": "Carrousel (5 visuels)",
+      "resultat": "publication programmée (version 486623486)",
+      "post_id": 486623486
+    },
+    "2026-12-31T12:00:00|486424171": {
+      "quand": "2026-12-26T11:13:03",
+      "type": "Carrousel (5 visuels)",
+      "resultat": "publication programmée (version 486623520)",
+      "post_id": 486623520
     }
   }
 }
