@@ -214,3 +214,13 @@ Maxime dans l'app.
 publication épinglée). Post du jeu en carrousel de 4 slides le 8/11 à 18h45 (uuid 8678981755129971254) ; vidéos en notification les 9 et 10/11 à 19h30 ; carrousels de relance les
 11/11 et 13/11 à 19h30, 15/11 à 12h00 et 20h30 ; posts FX3, gimbal, férié et rushes dupliqués à 12h00 ;
 post de fin le 16/11 à 18h30. Au tirage, additionner les chances Instagram et TikTok.
+
+## Vérification des deux semaines, 30/11/2026 (30/11 au 13/12)
+- **08/12 « Dans 4 jours, l'HYROX de Paris »** : armé par la relève du 25/11 alors que la légende portait
+  « [Jours où je suis sur place : à compléter] » (le garde-fou ne voyait que les crochets en majuscules). Crochet
+  réécrit « [JOURS SUR PLACE À COMPLÉTER] » et post remis en brouillon (id 447119373). Garde-fou élargi dans
+  `scripts/review.py` : un crochet qui contient « à compléter », « à confirmer », « à remplir », « à préciser »,
+  « à vérifier » ou « à définir » retient le post, quelle que soit la casse.
+- **30/11** (438229963) : toujours en brouillon, « [CRÉDIT PHOTOGRAPHE] » de Nice à donner par Maxime.
+- Dates relues sur le web le 30/11 : HYROX de Paris du 12 au 20/12 (courses les 12, 13 puis du 16 au 20),
+  Fête des Lumières du 5 au 8/12.
