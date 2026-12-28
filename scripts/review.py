@@ -70,12 +70,15 @@ JOURS = ["Lun", "Mar", "Mer", "Jeu", "Ven", "Sam", "Dim"]
 RESEAUX = {"instagram": "IG", "facebook": "FB", "tiktok": "TikTok", "linkedin": "LinkedIn",
            "youtube": "YT", "twitter": "X", "pinterest": "Pinterest", "threads": "Threads",
            "gmb": "GMB"}
-# Un crochet tout en majuscules ([VAINQUEUR]), ou un crochet qui dit lui-même qu'il reste
-# à remplir, quelle que soit la casse : « [Jours où je suis sur place : à compléter] » est
-# passé en publication automatique le 25/11/2026 parce que seul le premier cas était vu.
+# Deux formes : le gabarit en capitales ([VAINQUEUR], [À COMPLÉTER]) et la consigne en
+# toutes lettres laissée entre crochets (« [Pourquoi je filme : à écrire avec tes mots] »).
+# La seconde passait le garde-fou : le post Filmakers du 08/12/2026 a été armé avec
+# « [Jours où je suis sur place : à compléter] » (relevé le 30/11), celui du 03/01/2027 avec
+# deux crochets vides (relevé le 27/12/2026). Un crochet banal en minuscules ([lien]) reste permis.
 PLACEHOLDER = re.compile(
     r"\[[A-ZÀ-Ü0-9][A-ZÀ-Ü0-9 +/'-]*\]"
-    r"|\[[^\]\n]*(?i:\b[àa] (?:compl[ée]ter|confirmer|remplir|pr[ée]ciser|v[ée]rifier|d[ée]finir))\b[^\]\n]*\]")
+    r"|\[[^\]\n]*(?i:\b[àa] (?:compl[ée]ter|[ée]crire|remplir|confirmer|pr[ée]ciser|valider"
+    r"|v[ée]rifier|d[ée]finir))\b[^\]\n]*\]")
 # Règle de rédaction de Maxime (mémoire redaction-sans-tirets) : aucun tiret cadratin ni
 # double tiret dans un texte publié. Une légende qui en contient n'est pas publiée seule.
 TIRET = re.compile(r"[—–]|--")

@@ -379,6 +379,84 @@
       "type": "Carrousel (5 visuels)",
       "resultat": "publication programmée (version 445009675)",
       "post_id": 445009675
+    },
+    "2026-12-14T18:00:00|407614252": {
+      "quand": "2026-12-01T07:10:33",
+      "type": "Post",
+      "resultat": "publication programmée (version 448946340)",
+      "post_id": 448946340
+    },
+    "2026-12-16T18:00:00|407619483": {
+      "quand": "2026-12-03T12:47:49",
+      "type": "Carrousel (7 visuels)",
+      "resultat": "publication programmée (version 452496823)",
+      "post_id": 452496823
+    },
+    "2026-12-18T18:00:00|407619532": {
+      "quand": "2026-12-04T19:21:20",
+      "type": "Post",
+      "resultat": "publication programmée (version 454611524)",
+      "post_id": 454611524
+    },
+    "2026-12-20T18:00:00|432915122": {
+      "quand": "2026-12-06T22:52:17",
+      "type": "Carrousel (5 visuels)",
+      "resultat": "publication programmée (version 456945331)",
+      "post_id": 456945331
+    },
+    "2026-12-08T18:00:00|457128962": {
+      "quand": "2026-12-07T15:59:59",
+      "type": "Post",
+      "resultat": "publication programmée (version 457982031)",
+      "post_id": 457982031
+    },
+    "2026-12-21T18:00:00|407620014": {
+      "quand": "2026-12-08T05:18:57",
+      "type": "Post",
+      "resultat": "publication programmée (version 458854686)",
+      "post_id": 458854686
+    },
+    "2026-12-23T18:00:00|407620434": {
+      "quand": "2026-12-09T18:16:12",
+      "type": "Carrousel (7 visuels)",
+      "resultat": "publication programmée (version 461274653)",
+      "post_id": 461274653
+    },
+    "2026-12-25T18:00:00|407620795": {
+      "quand": "2026-12-11T21:14:54",
+      "type": "Post",
+      "resultat": "publication programmée (version 464525419)",
+      "post_id": 464525419
+    },
+    "2026-12-27T18:00:00|429820748": {
+      "quand": "2026-12-13T19:22:48",
+      "type": "Carrousel (6 visuels)",
+      "resultat": "publication programmée (version 466605881)",
+      "post_id": 466605881
+    },
+    "2026-12-28T18:00:00|407621468": {
+      "quand": "2026-12-14T21:25:14",
+      "type": "Post",
+      "resultat": "publication programmée (version 468463619)",
+      "post_id": 468463619
+    },
+    "2026-12-30T18:00:00|407623460": {
+      "quand": "2026-12-16T23:10:39",
+      "type": "Carrousel (8 visuels)",
+      "resultat": "publication programmée (version 471992889)",
+      "post_id": 471992889
+    },
+    "2027-01-01T18:00:00|407701786": {
+      "quand": "2026-12-18T20:43:34",
+      "type": "Post",
+      "resultat": "publication programmée (version 475107340)",
+      "post_id": 475107340
+    },
+    "2027-01-03T18:00:00|429820780": {
+      "quand": "2026-12-20T20:14:32",
+      "type": "Post",
+      "resultat": "publication programmée (version 477452907)",
+      "post_id": 477452907
     }
   }
 }

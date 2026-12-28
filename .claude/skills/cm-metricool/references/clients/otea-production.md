@@ -160,3 +160,16 @@ dans le scratchpad de la session (`otea-2110/journal-ids.json`).
   publication automatique conservée (nouveaux ids 447119488 et 447119504). Le carrousel du 16/12 (402271642, encore
   en brouillon) est à contrôler de la même façon.
 - **11/12** (440490875) : toujours retenu par « [À CONFIRMER DISPONIBILITÉ DU 06/02 AU 22/02] ».
+
+## Routine du lundi 28/12/2026 : semaine du 4 au 10 janvier 2027
+La semaine était vide (aucun post, aucune story après le 03/01). Créés en brouillon, la relève les arme :
+- **Stories** 04 au 10/01 à 10:00, Instagram et Facebook, mêmes sept vidéos muettes que les semaines
+  précédentes : 489282642, 489282650, 489282658, 489282670, 489282683, 489282692, 489282701.
+- **Lun 04/01 12:00** (489286681) : « le plan de communication 2027 », photo 01 (08decdeb).
+- **Mer 06/01 12:00** (489286701) : carrousel A2 « 4 erreurs qui gâchent le film de votre séminaire »,
+  spec `carrousels/otea-production/2027-01-06-erreurs-captation-seminaire.json`, fonds 03, 17, 08, 07, 20,
+  09, 12, 40. Vise les séminaires de mars et avril (fenêtre J-60).
+- **Ven 08/01 12:00** (489286722) : « Combien de temps allez-vous bloquer nos bureaux ? », photo 18 (5f97a127).
+- Crédit Homé-Sanfaute posé dans les trois légendes ; sur LinkedIn le tag reste à poser à la main.
+- Le carrousel A8 du 30/12 (402271737) est toujours retenu par sa ligne « à approuver » (disponibilités de
+  février et d'avril) : sans réponse de Maxime, le mercredi 30/12 reste sans publication.

@@ -1,0 +1,69 @@
+{
+  "client": "otea-production",
+  "slug": "2027-01-06-erreurs-captation-seminaire",
+  "archetype": "A2",
+  "pilier": "P1",
+  "date_time": "2027-01-06T12:00:00",
+  "cible": "Dirigeant ou responsable communication de PME qui organise un séminaire ou une convention au printemps et veut en garder un film utile",
+  "sujet": "Séminaires de printemps (mars, avril) : les erreurs de préparation qui gâchent la captation, publiées deux mois avant",
+  "slides": [
+    {
+      "kicker": "Séminaire",
+      "title": "**4 erreurs** qui gâchent le film de votre séminaire",
+      "body": "",
+      "cover": true,
+      "photo": "03"
+    },
+    {
+      "kicker": "Le constat",
+      "title": "Le film se joue avant le jour J",
+      "body": "Votre séminaire de printemps se prépare maintenant. Sa captation aussi : le jour même, **il est trop tard** pour corriger.",
+      "photo": "17"
+    },
+    {
+      "kicker": "Erreur 1",
+      "title": "Briefer le vidéaste en dernier",
+      "body": "Sans le déroulé, il découvre les temps forts en même temps que la salle. **Envoyez-le dès qu'il existe.**",
+      "photo": "08"
+    },
+    {
+      "kicker": "Erreur 2",
+      "title": "Négliger le son",
+      "body": "Une belle image avec un son de salle ne se rattrape pas au montage. Prévoyez **un micro par intervenant**.",
+      "photo": "07"
+    },
+    {
+      "kicker": "Erreur 3",
+      "title": "Tout filmer, sans objectif",
+      "body": "Aftermovie, résumé pour les absents, extraits pour LinkedIn : **chaque usage demande ses plans**. Décidez avant.",
+      "photo": "20"
+    },
+    {
+      "kicker": "Erreur 4",
+      "title": "Ne prévenir personne",
+      "body": "Un participant surpris par la caméra se ferme. **Annoncez le tournage** dès l'invitation, avec l'autorisation d'image.",
+      "photo": "09"
+    },
+    {
+      "kicker": "À retenir",
+      "title": "Quatre réflexes avant le jour J",
+      "body": "Le déroulé envoyé au vidéaste. **Un micro par voix.** Un usage décidé. Des participants prévenus.",
+      "photo": "12"
+    },
+    {
+      "kicker": "OTEA Production",
+      "title": "Un séminaire au printemps ?",
+      "body": "Préparons sa captation dès maintenant : **écrivez-nous en message.**",
+      "photo": "40",
+      "cta": true
+    }
+  ],
+  "caption": "🎤 Votre séminaire de printemps se filmera le jour J. Sa captation, elle, se prépare maintenant.\n\n4 erreurs qui gâchent le film d'un événement d'entreprise, et le réflexe qui corrige chacune. À garder pour votre prochain brief. Faites défiler.\n\n💼 Un séminaire en mars ou en avril ? Écrivez-nous en message.",
+  "hashtags": [
+    "#seminaire",
+    "#evenementdentreprise",
+    "#captationvideo",
+    "#oteaproduction"
+  ],
+  "note": "Créé le 28/12/2026 par la routine du lundi (semaine du 4 janvier vide). Fonds : banque HOME SANFAUTE, crédit posé d'office."
+}
