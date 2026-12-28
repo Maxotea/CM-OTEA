@@ -349,6 +349,18 @@
       "type": "Story",
       "resultat": "publication programmée (version 485446886)",
       "post_id": 485446886
+    },
+    "2027-01-11T08:00:00|441907882": {
+      "quand": "2026-12-28T13:35:26",
+      "type": "Post",
+      "resultat": "publication programmée (version 490003202)",
+      "post_id": 490003202
+    },
+    "2027-01-11T12:00:00|441907935": {
+      "quand": "2026-12-28T13:35:27",
+      "type": "Story",
+      "resultat": "publication programmée (version 490003247)",
+      "post_id": 490003247
     }
   }
 }
