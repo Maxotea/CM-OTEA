@@ -14,7 +14,7 @@ description: Workflow complet de community management multi-comptes — génère
 4. Créer la fiche du client dans `references/clients/` en dupliquant `_template-nouveau-client.md`, la remplir, et mettre à jour la mémoire.
 
 **Routine hebdomadaire** (déclenchée par « routine hebdo » ou équivalent — un rappel récurrent du lundi existe sur le téléphone de l'utilisateur) :
-0. **Le carrousel du mercredi de chaque compte est-il écrit, rendu et planifié ?** C'est le premier point de la routine, avant l'horizon : un carrousel manquant se voit dans le fil, un trou à la semaine 12 non. Voir `references/carrousels-hebdo.md`.
+0. **Le carrousel du mercredi de chaque compte (sauf Otea Filmakers, jamais de carrousel) est-il écrit, rendu et planifié ?** C'est le premier point de la routine, avant l'horizon : un carrousel manquant se voit dans le fil, un trou à la semaine 12 non. Voir `references/carrousels-hebdo.md`.
 1. Pour CHAQUE marque : `list_scheduled_posts` sur les 14 prochaines semaines → mesurer l'horizon couvert.
 2. **Repérer les suppressions** en comparant avec ce qui avait été planifié : photo retirée d'un brouillon, ou brouillon disparu = un refus de l'utilisateur → appliquer les « Règles de recréation après suppression » ci-dessous.
 3. Compléter pour revenir à ~13 semaines d'avance (générer la ou les semaines manquantes avec l'actu fraîche du secteur, vérifiée par recherche web).
@@ -52,7 +52,9 @@ Toujours vérifier par recherche web avant d'écrire : dates réelles des évén
 
 5 piliers : P1 pédagogie métier (30%), P2 actu secteur (25%), P3 coulisses (20%), P4 saisonnalité client (15%), P5 preuve sociale (10%). Cadence : 3 posts feed/semaine (lundi P2, **mercredi carrousel**, vendredi P5/P4) + stories. Semaine d'événement majeur : 4-5 posts.
 
-**Le mercredi est un carrousel, sur tous les comptes, toutes les semaines.** Il remplace le post feed du mercredi, il ne s'y ajoute pas : le volume mensuel et donc le palier vendu ne bougent pas. C'est le format qui produit le plus de sauvegardes et de partages. Structure, archétypes, adaptation à la typologie et à la cible, méthode de planification : `references/carrousels-hebdo.md`. Les specs vivent dans `carrousels/<client>/`, le rendu se fait avec `scripts/carrousel.py`.
+**⛔ Otea Filmakers : plus jamais de carrousel (Maxime, 28/12/2026).** Ni le mercredi, ni en récap du mois, ni à J+2 d'un événement : une vidéo (Reel), sinon une photo seule.
+
+**Le mercredi est un carrousel, sur tous les autres comptes, toutes les semaines.** Il remplace le post feed du mercredi, il ne s'y ajoute pas : le volume mensuel et donc le palier vendu ne bougent pas. C'est le format qui produit le plus de sauvegardes et de partages. Structure, archétypes, adaptation à la typologie et à la cible, méthode de planification : `references/carrousels-hebdo.md`. Les specs vivent dans `carrousels/<client>/`, le rendu se fait avec `scripts/carrousel.py`.
 
 Déclencheurs automatiques :
 - **J-7 avant événement** → post/reel preview

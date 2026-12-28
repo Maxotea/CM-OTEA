@@ -78,10 +78,11 @@ def controle_configs(vue):
 def controle_carrousels(vue, aujourd_hui):
     """Le carrousel du mercredi, pour chaque compte actif qui a une DA de carrousel."""
     sys.path.insert(0, str(ROOT / "scripts"))
-    from publier import BLOG_IDS  # noqa: E402
+    from publier import BLOG_IDS, SANS_CARROUSEL  # noqa: E402
     themes = set(_json("scripts/themes.json")) - {"_doc"}
     actifs = [c["slug"] for c in vue
-              if c["client_actif"] is not False and c["slug"] in BLOG_IDS and c["slug"] in themes]
+              if c["client_actif"] is not False and c["slug"] in BLOG_IDS and c["slug"] in themes
+              and c["slug"] not in SANS_CARROUSEL]
     lignes = []
     # Le vendredi, l'action vise le mercredi de la semaine SUIVANTE : dès le vendredi on
     # regarde donc deux mercredis, sinon on ne verrait le manque qu'après l'échec du run.
