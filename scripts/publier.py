@@ -45,6 +45,9 @@ BLOG_IDS = {
     "run-on-invest": 6636615,
 }
 
+# Maxime, 28/12/2026 : plus jamais de carrousel sur Otea Filmakers.
+SANS_CARROUSEL = {"otea-filmakers"}
+
 
 def _req(url, method="GET", body=None, headers=None):
     """Appel HTTP. Retourne un objet si la réponse est du JSON, la chaîne brute sinon.
@@ -176,6 +179,9 @@ def poste_du_jour(posts):
 def publier(spec_path, dry_run=False, remplacer=False):
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
     client, slug = spec["client"], spec["slug"]
+    if client in SANS_CARROUSEL:
+        print(f"! {client} {slug} : plus de carrousel sur ce compte, ignoré")
+        return
     blog_id = BLOG_IDS[client]
     dossier = ROOT / "medias" / client / "carrousels" / slug
     manifest = json.loads((dossier / "manifest.json").read_text(encoding="utf-8"))

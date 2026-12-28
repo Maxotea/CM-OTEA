@@ -1,6 +1,8 @@
 # Carrousel hebdomadaire — un par semaine, par client
 
-Depuis août 2026, **chaque compte client publie un carrousel par semaine**. C'est le format qui
+**⛔ Exception : Otea Filmakers, plus jamais de carrousel (Maxime, 28/12/2026).** `scripts/publier.py` les refuse (`SANS_CARROUSEL`).
+
+Depuis août 2026, **chaque autre compte client publie un carrousel par semaine**. C'est le format qui
 produit le plus de sauvegardes et de partages — deux signaux qui portent bien plus loin qu'un like,
 et les seuls qui font sortir un post de l'audience déjà acquise.
 
@@ -142,6 +144,8 @@ réservée aux posts simples et aux reels. Une photo réelle peut s'insérer en 
 existe et sert le sujet — jamais une photo IA présentée comme un résultat client.
 
 ### Le style « educatif » (Otea Filmakers, 08/11/2026)
+
+**Arrêté pour Filmakers le 28/12/2026 : ce compte ne publie plus de carrousel.**
 
 Pour les séries pédagogiques de Filmakers (programme `plans/otea/2026-11-filmakers-educatif.md`), un
 spec peut porter `"style": "educatif"`. Le rendu passe alors par `scripts/carrousel_educatif.py` : chaque

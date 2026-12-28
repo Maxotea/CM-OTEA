@@ -1,9 +1,12 @@
 ---
 name: recap-photo-mois
-description: Agent Cowork mensuel (le 28 de chaque mois, 9h, ordinateur allumé) qui fait le récap photo du mois pour OTEA Production et Otea Filmakers à partir de la galerie Photos du Mac (iPhone, tournages, projets) et le programme en brouillon dans Metricool. Utilise-le aussi quand Maxime dit « fais le récap du mois », « récap photo », « le mois en images ».
+description: Agent Cowork mensuel (le 28 de chaque mois, 9h, ordinateur allumé) qui fait le récap photo du mois pour OTEA Production (jamais Otea Filmakers, sans carrousel depuis le 28/12/2026) à partir de la galerie Photos du Mac (iPhone, tournages, projets) et le programme en brouillon dans Metricool. Utilise-le aussi quand Maxime dit « fais le récap du mois », « récap photo », « le mois en images ».
 ---
 
-# Récap photo du mois (OTEA Production et Otea Filmakers)
+# Récap photo du mois (OTEA Production)
+
+**⛔ Depuis le 28/12/2026, plus jamais de carrousel sur Otea Filmakers (Maxime).** Ne prépare et ne
+programme rien pour ce compte : ignore les passages « Otea Filmakers » ci-dessous.
 
 Demande de Maxime du 22/10/2026 : « un récap photo que tu récupères dans ma galerie, dans ce que
 j'ai fait, dans mes projets, photos prises avec mon iPhone ou des tournages aussi […] un petit
