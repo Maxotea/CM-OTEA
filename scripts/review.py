@@ -70,12 +70,13 @@ JOURS = ["Lun", "Mar", "Mer", "Jeu", "Ven", "Sam", "Dim"]
 RESEAUX = {"instagram": "IG", "facebook": "FB", "tiktok": "TikTok", "linkedin": "LinkedIn",
            "youtube": "YT", "twitter": "X", "pinterest": "Pinterest", "threads": "Threads",
            "gmb": "GMB"}
-# Deux formes : [VAINQUEUR] en capitales, ou une consigne de rédaction entre crochets,
-# en minuscules (« [Pourquoi je filme : à écrire avec tes mots] », vu le 21/12/2026 sur un
-# post Filmakers armé avec ses crochets). Un [lien] seul reste du texte.
-PLACEHOLDER = re.compile(r"\[[A-ZÀ-Ü0-9][A-ZÀ-Ü0-9 +/'-]*\]"
-                         r"|(?i:\[[^\]\n]*\b[àa] (?:compléter|completer|écrire|ecrire|confirmer"
-                         r"|remplir|fournir|approuver|valider|préciser|preciser)\b[^\]\n]*\])")
+# Deux formes : le gabarit en capitales ([VAINQUEUR], [À COMPLÉTER]) et la consigne en
+# toutes lettres laissée entre crochets (« [Pourquoi je filme : à écrire avec tes mots] »).
+# La seconde passait le garde-fou : le post Filmakers du 03/01/2027 a été armé avec deux
+# crochets vides (relevé le 27/12/2026). Un crochet banal en minuscules ([lien]) reste permis.
+PLACEHOLDER = re.compile(
+    r"\[[A-ZÀ-Ü0-9][A-ZÀ-Ü0-9 +/'-]*\]"
+    r"|\[[^\]\n]*(?i:\b[àa] (?:compl[ée]ter|[ée]crire|remplir|confirmer|pr[ée]ciser|valider|fournir|approuver))\b[^\]\n]*\]")
 # Règle de rédaction de Maxime (mémoire redaction-sans-tirets) : aucun tiret cadratin ni
 # double tiret dans un texte publié. Une légende qui en contient n'est pas publiée seule.
 TIRET = re.compile(r"[—–]|--")

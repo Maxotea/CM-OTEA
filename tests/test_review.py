@@ -63,6 +63,7 @@ def test_reseaux_du_abrege_et_tolere_l_inconnu():
     ("un [lien] en minuscules n'est pas un placeholder", False),
     ("[Pourquoi je filme, l'histoire derrière OTEA Filmakers : à écrire avec tes mots]", True),
     ("[Ce que je veux garder en 2027 : à compléter]", True),
+    ("[La pièce que je n'oublie jamais, et pourquoi : À confirmer par Maxime]", True),
     ("[photo à fournir par le client]", True),
     ("voir [la vidéo] et [le lien]", False),
     ("aucun crochet ici", False),
