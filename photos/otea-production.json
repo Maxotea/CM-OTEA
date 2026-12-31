@@ -5206,5 +5206,29 @@
       "source": "appli Photos, iPhone 15 Pro Max",
       "fichier": "medias/otea-production/nouvelles-2026-10/20261006-camera-filme-conference-avignon.jpg"
     }
+  ],
+  "_doc_photos_papier": "Photos vues et validées par Maxime sur la maquette papier découpé du 31/12/2026, réservées à ce style (scripts/carrousel_papier.py) : pas de fond 4:5 ni de version story.",
+  "photos_papier": [
+    {
+      "cle": "gimbal-golf",
+      "drive_nom": "HOME-SANFAUTE-260506-153801-01231.jpg",
+      "sujet": "Vidéaste en casquette blanche qui opère un gimbal",
+      "provenance": "client",
+      "credit": "Jean-Philippe Homé-Sanfaute, photographe (shooting commandé par OTEA Production)"
+    },
+    {
+      "cle": "tablette-regie",
+      "drive_nom": "HOME-SANFAUTE-260911-123838-03685.jpg",
+      "sujet": "Vidéaste en t-shirt noir, tablette en main, en régie",
+      "provenance": "client",
+      "credit": "Jean-Philippe Homé-Sanfaute, photographe (shooting commandé par OTEA Production)"
+    },
+    {
+      "cle": "salle-applaudit",
+      "drive_nom": "HOME-SANFAUTE-251003-075414-4347.jpg",
+      "sujet": "Salle d'événement : intervenant qui applaudit devant le public",
+      "provenance": "client",
+      "credit": "Jean-Philippe Homé-Sanfaute, photographe (shooting commandé par OTEA Production)"
+    }
   ]
 }

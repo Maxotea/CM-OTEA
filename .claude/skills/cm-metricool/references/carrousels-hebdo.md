@@ -161,6 +161,21 @@ aux stories. Tout le reste de la doctrine s'applique : 8 slides, 40 mots, deux a
 aucun crochet, aucun tiret cadratin, un texte qui déborde fait échouer le rendu. Mêmes sorties
 (slides, `caption.txt`, `manifest.json` avec `style`), même planification par `publier.py`.
 
+### Le style « papier » (OTEA Production, 31/12/2026)
+
+Adopté par Maxime le 31/12/2026 : l'ancien rendu montrait trop de texte. C'est le style par défaut du
+compte (`"style": "papier"` dans `themes.json`), rendu par `scripts/carrousel_papier.py`. Modèle :
+`carrousels/otea-production/2027-01-06-erreurs-captation-seminaire.json`.
+
+- **Une idée, un visuel** : chaque slide montre sa phrase avec un objet en papier et une vraie photo
+  détourée en noir et blanc. Jamais une slide de texte seul, jamais d'image générée, jamais deux fois la même photo.
+- **Gabarits** : `couverture` (grand `chiffre`), `scene` (`objet` : `calendrier`, `deroule`, `ondes`,
+  `tirages`, `invitation`), `reflexes` (4 `items`), `cta`. Titre en une ou deux lignes, séparées par `\n`.
+- **Sujet sans objet adapté** : ajouter une fonction dans `SCENES`, plutôt que recycler un objet hors sujet.
+- **Nouvelle photo** : la découper sur le Mac avec `python3 scripts/decoupe-papier.py <client> <clé> <original>`,
+  puis regarder le résultat (visage, mains, objectif). La découpe est versionnée dans `assets/decoupes/`.
+- Le rendu utilise Chrome ; `--check` mesure les textes sans lui.
+
 ## 7. Production
 
 ```bash
