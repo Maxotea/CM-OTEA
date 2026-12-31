@@ -66,7 +66,7 @@ déjà muettes — non touchées. Anciens brouillons supprimés : 355805250, …
 ## Carrousel hebdo (créneau du mercredi, 12h, Instagram + Facebook + LinkedIn)
 - **Typologie** : B2B projet → la preuve est la méthode et le cadrage. **Cible** : dirigeant ou responsable communication de PME, souvent échaudé par une première vidéo qui n'a rien donné. Ce qu'il veut vérifier : que ça sert un objectif business et que ça ne va pas immobiliser son entreprise.
 - **Archétypes prioritaires** : A2 (erreurs), A1 (méthode), A8 (rétroplanning saisonnier), A7 (coulisses, lève l'objection « on va bloquer les bureaux »). A6 possible mais **toute statistique du secteur exige une source web datée**.
-- **DA carrousel** (`scripts/themes.json` → `otea-production`) : fond #201E1E, texte #F1F1F1, accent orange #FF5800, secondaire vert d'eau #ACC1C0, titres en capitales, sans filet. Charte Brandbook 2026, police Forma DJR Display si installée.
+- **DA carrousel** : style « papier découpé », adopté par Maxime le 31/12/2026 (`carrousels-hebdo.md`, §6). Un objet en papier et une vraie photo détourée par slide, peu de texte. Couleurs de la charte : #FF5800, #201E1E, #F1F1F1, #ACC1C0. Titres en Sofia Sans Extra Condensed, corps en Inter Display.
 - **Planifiés (spec dans `carrousels/otea-production/`)** : 12/08 A2 « 5 erreurs qui plombent une vidéo d'entreprise » · 19/08 A1 « De l'idée au film livré » · 26/08 A8 « Vœux 2027 : le rétroplanning » (temps fort sept-oct de la fiche) · 02/09 A7 « Ce qui se passe le jour du tournage ».
 - **Réserve de sujets** : « Vertical ou horizontal : comment choisir » (A5) · « Ce qu'une journée de tournage peut produire » (A1, argument déclinaisons) · budgets Q4 et plans de com (A8, septembre) · cas client commenté (A3, avec accord).
 - **Vigilance** : les fourchettes de devis ne sont pas renseignées → aucun tarif ni délai chiffré tant que Maxime ne les fournit pas. Ce compte est aussi la vitrine de l'offre CM : un carrousel réussi ici est un cas d'usage commercial réutilisable.
@@ -156,9 +156,8 @@ La semaine était vide (aucun post, aucune story après le 03/01). Créés en br
 - **Stories** 04 au 10/01 à 10:00, Instagram et Facebook, mêmes sept vidéos muettes que les semaines
   précédentes : 489282642, 489282650, 489282658, 489282670, 489282683, 489282692, 489282701.
 - **Lun 04/01 12:00** (489286681) : « le plan de communication 2027 », photo 01 (08decdeb).
-- **Mer 06/01 12:00** (489286701) : carrousel A2 « 4 erreurs qui gâchent le film de votre séminaire »,
-  spec `carrousels/otea-production/2027-01-06-erreurs-captation-seminaire.json`, fonds 03, 17, 08, 07, 20,
-  09, 12, 40. Vise les séminaires de mars et avril (fenêtre J-60).
+- **Mer 06/01 12:00** (496241554 depuis le 31/12, brouillon, uuid 933972810410444150) : carrousel A2 « 4 erreurs qui gâchent le film de votre séminaire »,
+  spec `carrousels/otea-production/2027-01-06-erreurs-captation-seminaire.json`, slides refaites en papier découpé le 31/12. Vise les séminaires de mars et avril (fenêtre J-60).
 - **Ven 08/01 12:00** (489286722) : « Combien de temps allez-vous bloquer nos bureaux ? », photo 18 (5f97a127).
 - Crédit Homé-Sanfaute posé dans les trois légendes ; sur LinkedIn le tag reste à poser à la main.
 - Le carrousel A8 du 30/12 (402271737) est toujours retenu par sa ligne « à approuver » (disponibilités de

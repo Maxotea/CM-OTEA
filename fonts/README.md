@@ -19,6 +19,7 @@ copiée telle quelle de `ofl/spacemono`.
 | `space-mono/` | `SpaceMono-Regular.ttf`, `SpaceMono-Bold.ttf` | statiques d'origine | Run On Invest (mention, registre, pied) |
 | `fraunces/` | `Fraunces-SemiBold.ttf` | Fraunces, opsz 100, wght 600, SOFT 0, WONK 0 | Pierre Huiban (sous-titres du gabarit `monologue` de `pierre-reel-ralenti.py`) |
 | `fraunces/` | `Fraunces-Regular.ttf` | Fraunces, opsz 100, wght 400, SOFT 0, WONK 0 | Pierre Huiban (phrases du gabarit `reel` de `pierre-reel-ralenti.py`, à défaut d'une Fraunces-Regular dans `--polices`) |
+| `sofia-sans/` | `SofiaSansExtraCondensed-BlackItalic.ttf` | Sofia Sans Extra Condensed Italic, wght 900 | OTEA Production (titres des carrousels papier) |
 
 Fraunces : instances produites le 13/10/2026 avec fontTools (`varLib.instancer`) depuis le
 fichier variable `Fraunces[SOFT,WONK,opsz,wght].ttf` (famille Google Fonts `ofl/fraunces`). Taille
