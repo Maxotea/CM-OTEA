@@ -56,3 +56,10 @@ def test_toutes_les_photos_sont_creditees(spec):
     photos = papier.banque(THEMES["otea-production"])
     assert len(papier.photos_du_spec(spec)) == 10
     assert all("Homé-Sanfaute" in photos[c]["credit"] for c in papier.photos_du_spec(spec))
+
+
+def test_affiche_une_seule_slide():
+    spec = json.loads((ROOT / "carrousels/otea-production/2027-01-01-bonne-annee.json").read_text(encoding="utf-8"))
+    assert papier.valider(spec, THEMES) == []
+    spec["slides"] *= 2
+    assert papier.valider(spec, THEMES)
