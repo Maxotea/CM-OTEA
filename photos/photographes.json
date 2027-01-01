@@ -19,6 +19,20 @@
       "mention_linkedin": "@Jean-Philippe Homé-Sanfaute",
       "formule": "Photos : ",
       "source_formule": "message de Jean-Philippe à Maxime, 06/11/2026 : « Sur LinkedIn tu peux mettre \"Photos : @Jean-Philippe Homé-Sanfaute\" pour que ça tague mon compte ». Compte Instagram relevé le 24/11/2026 sur son site home-sanfaute.fr (lien instagram.com/homesanfaute_photography)."
+    },
+    {
+      "cle": "agnes-colombo",
+      "nom": "Agnès Colombo",
+      "metier": "photographe portrait, Paris",
+      "instagram": "",
+      "prefixes_fichier": [
+        "PORTRAIT-PRO-VIDEASTE-INDEPENDANT-AGNES-COLOMBO"
+      ],
+      "dans_credit": [
+        "Agnès Colombo"
+      ],
+      "formule": "Photo : ",
+      "source_formule": "nom lu dans les fichiers de la séance studio du 28/03/2025 ; compte Instagram à renseigner, ne pas le deviner"
     }
   ]
 }

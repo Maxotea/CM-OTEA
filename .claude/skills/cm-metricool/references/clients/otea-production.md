@@ -37,6 +37,24 @@ Décidé avec Maxime le 13/10/2026 sur les chiffres Metricool (81 abonnés Insta
 - ⚠️ **PIÈGE API : le PUT scheduler Metricool ne remplace PAS le média** — il répond 200 mais recrée parfois le post sous un nouvel ID (fantômes/doublons). Pour changer un visuel : **`bulk_replace_posts`** (code action : crée le nouveau post avec média + heure Paris exacte, puis supprime l'ancien) + `bulk_delete_posts` pour nettoyer. Ne JAMAIS utiliser bulk_update_post_media (retirée de la méthode).
 - Méthode : recréation via `schedule_post` (pas d'action « attacher média par URL » ; `upload_image_attach_post` existe mais exige le base64, non exploitable à l'échelle). Bug +7h → `bulk_update_post_times` à 12:00. Vérifier `resolvedParams.blogId.label` = OTEA PRODUCTION à chaque création.
 
+## ⛔ Style papier découpé PARTOUT (règle de Maxime, 01/01/2027)
+
+Maxime a vu sortir un post et des stories à l'ancien style le lendemain de l'adoption du papier découpé :
+« on a fait tout un nouveau style, et là je vois une publication, c'est l'ancien style, c'est pas possible ».
+**Tout visuel de ce compte est en papier découpé : carrousels, posts à une image ET stories.** Cette règle
+prime sur tout ce que l'historique ci-dessous raconte des anciennes stories.
+
+- **Post à une image** : spec `carrousels/otea-production/<date>-<slug>.json` avec `"format": "affiche"` et une
+  seule slide de gabarit `scene`, rendue par `scripts/carrousel.py`. Jamais une photo brute seule.
+- **Story du jour** : spec `stories/otea-production/<date>-<slug>.json` sans `temps_fort`, une scène, `"duree": 6`,
+  rendue par `scripts/mini_story.py` (Mac seulement). Modèles : les neuf specs du 02 au 10/01/2027.
+- **Interdit** : reprendre les sept vidéos de la rotation d'août à décembre 2026 (titre blanc, barre orange,
+  photo sur fond flouté), `carte-story.py` et `story-photo.py` pour ce compte. Les vidéos sont dans
+  `medias_retenus` de `reviews/config.json` : la relève ne les publie plus.
+- **Impossible de rendre (pas de Mac)** : laisser le créneau vide et le dire dans le bilan. Jamais l'ancien style
+  en remplacement.
+- Photos de Maxime en studio (Agnès Colombo, 28/03/2025) : clés `studio-*` du manifeste.
+
 ## Stories quotidiennes août 2026 (28/07/2026)
 - Banque 7 stories 9:16 `medias/otea-production/ia/stories/` (lun belle-semaine, mar idée-vidéo, mer coulisses, jeu conseil, ven parlons-projet, sam captation, dim inspiration). DA orange/noir/teal. Vérifiées.
 - **31 stories planifiées ✅** 01→31/08 à 10:00, IG+FB (stories LinkedIn non supportées), brouillon, via `bulk_schedule_stories`.

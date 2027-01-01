@@ -1,0 +1,22 @@
+{
+  "client": "otea-production",
+  "slug": "2027-01-09-captation-salle",
+  "date_time": "2027-01-09T10:00:00",
+  "libelle": "Story · Captation événement",
+  "scenes": [
+    {
+      "objet": "bulles",
+      "photo": "maxime-derriere-camera",
+      "title": "Filmer la scène\nne suffit pas",
+      "items": [
+        "La scène",
+        "La salle",
+        "Les réactions"
+      ],
+      "body": "Ce sont les visages **qui racontent la journée**.",
+      "kicker": "Captation événement",
+      "fond": "creme",
+      "duree": 6
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "client": "otea-production",
+  "slug": "2027-01-19-seminaires-de-mai",
+  "date_time": "2027-01-19T12:00:00",
+  "temps_fort": "2027-05",
+  "cible": "communication, RH et événementiel : séminaires de mai",
+  "origine": "carrousels/otea-production/2027-01-06-erreurs-captation-seminaire.json",
+  "libelle": "Mini story · Séminaires de mai",
+  "scenes": [
+    {
+      "objet": "calendrier",
+      "photo": "maxime-camera-sourire",
+      "place": [
+        500,
+        1330,
+        600
+      ],
+      "kicker": "Séminaires de mai",
+      "title": "Votre séminaire\nse filme en mai",
+      "body": "La captation, elle, **se cale dès janvier**."
+    },
+    {
+      "objet": "bulles",
+      "photo": "maxime-derriere-camera",
+      "kicker": "Trois points à caler",
+      "title": "Avant d'envoyer\nles invitations",
+      "items": [
+        "Le déroulé",
+        "Un micro par voix",
+        "Le but du film"
+      ],
+      "body": "Dites-nous à qui le film s'adresse, **on cadre en conséquence**."
+    },
+    {
+      "objet": "clap",
+      "photo": "gimbal-golf",
+      "kicker": "Le jour J",
+      "title": "Une journée,\nplusieurs films",
+      "items": [
+        "Aftermovie",
+        "Interviews",
+        "Extraits"
+      ],
+      "body": "Pour vos équipes, votre site et **vos réseaux**."
+    },
+    {
+      "objet": "enveloppe",
+      "photo": "maxime-rit-camera",
+      "title": "Votre date\nest posée ?",
+      "body": "**Écrivez-nous en message**, nous préparons la suite avec vous.",
+      "message": [
+        "Votre date",
+        "votre lieu"
+      ]
+    }
+  ]
+}

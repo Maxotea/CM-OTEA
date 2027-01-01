@@ -5229,6 +5229,101 @@
       "sujet": "Salle d'événement : intervenant qui applaudit devant le public",
       "provenance": "client",
       "credit": "Jean-Philippe Homé-Sanfaute, photographe (shooting commandé par OTEA Production)"
+    },
+    {
+      "cle": "maxime-derriere-camera",
+      "drive_nom": "20260702-maxime-derriere-camera.jpg",
+      "sujet": "Maxime penché derrière la caméra",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Jean-Philippe Homé-Sanfaute, photographe (shooting commandé par OTEA Production)"
+    },
+    {
+      "cle": "maxime-rit-camera",
+      "drive_nom": "20260702-maxime-rit-camera.jpg",
+      "sujet": "Maxime éclate de rire",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Jean-Philippe Homé-Sanfaute, photographe (shooting commandé par OTEA Production)"
+    },
+    {
+      "cle": "maxime-camera-sourire",
+      "drive_nom": "20260702-maxime-camera-sourire.jpg",
+      "sujet": "Maxime à côté de sa caméra, sourire",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Jean-Philippe Homé-Sanfaute, photographe (shooting commandé par OTEA Production)"
+    },
+    {
+      "cle": "fx3",
+      "drive_nom": "20250114-fx3-poignee-xlr-table.jpg",
+      "sujet": "Sony FX3 avec poignée XLR",
+      "provenance": "client",
+      "visible": "personne"
+    },
+    {
+      "cle": "studio-4",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-4.jpg",
+      "sujet": "Maxime en studio : grand sourire, blouson, coude sur la table",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
+    },
+    {
+      "cle": "studio-3",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-3.jpg",
+      "sujet": "Maxime en studio : regard caméra, blouson",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
+    },
+    {
+      "cle": "studio-8",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-8.jpg",
+      "sujet": "Maxime en studio : assis, sourire, blouson",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
+    },
+    {
+      "cle": "studio-26",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-26.jpg",
+      "sujet": "Maxime en studio : lunettes futuristes et casque, tête levée",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
+    },
+    {
+      "cle": "studio-30",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-30.jpg",
+      "sujet": "Maxime en studio : doigt sur la bouche, clin d'œil, casque",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
+    },
+    {
+      "cle": "studio-66",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-66.jpg",
+      "sujet": "Maxime en studio : joue dans la main, moue",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
+    },
+    {
+      "cle": "studio-68",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-68.jpg",
+      "sujet": "Maxime en studio : mains en avant, regard caméra",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
+    },
+    {
+      "cle": "studio-21",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-21.jpg",
+      "sujet": "Maxime en studio : main sur la joue, regard en coin",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
     }
   ]
 }

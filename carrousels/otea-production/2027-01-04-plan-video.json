@@ -1,0 +1,22 @@
+{
+  "client": "otea-production",
+  "slug": "2027-01-04-plan-video",
+  "format": "affiche",
+  "archetype": "affiche",
+  "pilier": "P1",
+  "date_time": "2027-01-04T12:00:00",
+  "cible": "Responsable communication qui prépare son plan 2027",
+  "sujet": "Plan de communication 2027 : trois questions avant la vidéo",
+  "slides": [
+    {
+      "gabarit": "scene",
+      "objet": "calendrier",
+      "fond": "sauge",
+      "photo": "studio-3",
+      "date": "2027-01-04",
+      "title": "« Faire une vidéo »\nn'est pas un plan",
+      "body": "À qui elle parle, ce qu'elle déclenche, où elle sort : **trois réponses** avant de tourner."
+    }
+  ],
+  "caption": "📅 Janvier, le plan de communication 2027 se remplit. La vidéo y tient souvent en une ligne : « faire une vidéo ».\n\nTrois questions pour que cette ligne serve à quelque chose. À qui parle-t-elle : candidats, clients, équipes ? Que doit faire la personne après l'avoir vue ? Où sera-t-elle diffusée : site, LinkedIn, salon, réunion interne ?\n\nTrois réponses, et le brief est à moitié écrit. Sans elles, on tourne de belles images qui ne servent personne.\n\n💼 Posons votre plan vidéo de l'année : écrivez-nous en message.\n\nPhoto : Agnès Colombo\n\n#videoentreprise #plandecommunication #marketingb2b #oteaproduction"
+}

@@ -11,6 +11,7 @@
 ## ⛔ Plus jamais de carrousel (Maxime, 28/12/2026, prime sur tout le reste)
 « Sur OTEA FileMakers, ne plus jamais mettre de carrousel. »
 - Aucun post à plusieurs images, sur aucun réseau : ni mercredi, ni éducatif, ni récap du mois, ni bilan. Un Reel, sinon une photo seule.
+- Pas de carte de texte seul non plus (01/01/2027) : « 365 jours et une carte vide », texte sur fond uni, est sortie ce jour-là à 18 h et Maxime l'a prise pour un carrousel de plus. Un Reel, sinon une vraie photo ; sans l'un ni l'autre, laisser le créneau vide et le signaler.
 - Les mentions de carrousel plus bas dans cette fiche sont de l'historique, pas des consignes.
 
 ## Format : la vidéo d'abord (Maxime, 23/11/2026)

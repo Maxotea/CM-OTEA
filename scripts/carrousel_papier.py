@@ -6,7 +6,8 @@ son idée avec un OBJET en papier et une vraie photo détourée (jamais une imag
 traverse le fond et se poursuit d'une slide à l'autre.
 
 Gabarits : couverture (champ `chiffre`), scene (champ `objet`), reflexes (4 `items`), cta.
-Objets de scène : calendrier, deroule, ondes, tirages, invitation. Un sujet qui demande un autre objet :
+Objets de scène : calendrier, deroule, ondes, tirages, invitation, voeux.
+Un post à image unique = le même spec avec `"format": "affiche"` et une seule slide, de gabarit scene (01/01/2027). Un sujet qui demande un autre objet :
 ajouter sa fonction et sa mise en place dans SCENES, ne pas recycler un objet qui ne raconte pas la phrase.
 
 Le SVG est rendu par Chrome sans fenêtre (présent sur le Mac et sur les runners GitHub ubuntu).
@@ -189,7 +190,7 @@ def corps(txt, x, y, lmax, encre, taille=44):
 
 # ---------------------------------------------------------------- objets en papier
 
-def feuille_deroule(x, y, w, h, rot, lignes=None, titre="Le déroulé", entoure=None):
+def feuille_deroule(x, y, w, h, rot, lignes=None, titre="Le déroulé", entoure=None, col=90):
     s = f'<g transform="rotate({rot},{x + w / 2},{y + h / 2})">{ciseaux(x, y, w, h, CREME, 5)}'
     if not lignes:                  # pictogramme
         for k, c in ((.2, ENCRE), (.38, SAUGE), (.55, ORANGE), (.72, SAUGE)):
@@ -198,7 +199,7 @@ def feuille_deroule(x, y, w, h, rot, lignes=None, titre="Le déroulé", entoure=
     s += texte(titre.upper(), x + 38, y + 92, 84, "s")
     for i, (heure, quoi) in enumerate(lignes):
         yy = y + 172 + i * 68
-        s += texte(heure, x + 38, yy, 33, "b") + texte(quoi, x + 128, yy, 33)
+        s += texte(heure, x + 38, yy, 33, "b") + texte(quoi, x + 38 + col, yy, 33)
         s += f'<path d="M{x + 38},{yy + 22} H{x + w - 38}" stroke="{SAUGE}" stroke-width="3"/>'
     if entoure:
         yy = y + 172 + (entoure - 1) * 68
@@ -301,6 +302,17 @@ def _invitation(s, client):
     return enveloppe(40, 710, 490, 310, carton)
 
 
+def _voeux(s, client):
+    """L'année en deux étages de papier et une pluie de confettis. `annee` = quatre chiffres."""
+    out = "".join(f'<g filter="url(#omb)">{texte(str(s["annee"])[k:k + 2], 40, y, 590, "s", CREME)}</g>'
+                  for k, y in ((0, 445), (2, 868)))
+    for _ in range(46):
+        x, y, c = R.uniform(0, W), R.uniform(20, 900), R.uniform(14, 30)
+        out += (f'<g transform="rotate({R.uniform(0, 180):.0f},{x:.0f},{y:.0f})">'
+                + ciseaux(x, y, c * 1.7, c, R.choice((ENCRE, SAUGE, CREME)), 3) + "</g>")
+    return out
+
+
 # Mise en place : titre = (x, y, taille, rotation) par ligne, perso = (x, bas, hauteur) par défaut,
 # carte = (y, pente), corps = (y, largeur), devant = l'objet passe devant la personne.
 HAUT_1 = ((56, 152, 176, -2), (300, 300, 120, 1))
@@ -315,6 +327,8 @@ SCENES = {
                     carte=(905, 26), corps=(1160, 900), devant=True, requis=("tirages",)),
     "invitation": dict(f=_invitation, titre=((56, 146, 150, -2), (530, 262, 150, 1.5)), perso=(480, 1120, 640),
                        carte=(1025, -20), corps=(1112, 930), devant=True, requis=("message",)),
+    "voeux": dict(f=_voeux, titre=((56, 880, 190, -2),), perso=(530, 1100, 1000), carte=(1000, 26),
+                  corps=(1140, 900), devant=False, requis=("annee",)),
 }
 
 
@@ -333,6 +347,13 @@ def _fond(slide, index):
     return "orange" if slide["gabarit"] in ("couverture", "cta") else slide.get("fond", ROTATION[index - 1])
 
 
+def signature(theme, papier):
+    """Le logo blanc en bas à droite, sur une étiquette noire quand le bas est clair."""
+    logo = _data(str(ROOT / theme["story"]["logo"]["fichier"]), "image/png")
+    fond = "" if papier == ENCRE else ciseaux(826, 1246, 206, 84, ENCRE, 4)
+    return f'{fond}<image href="{logo}" x="840" y="1254" width="178" height="68"/>'
+
+
 def _titre(slide, places, b1, b2):
     lignes = slide["title"].split("\n")
     return "".join(bande(t, x, y, ta, *c, rot) for t, (x, y, ta, rot), c in zip(lignes, places, (b1, b2)))
@@ -345,6 +366,8 @@ def svg_slide(spec, slide, theme, index, total):
     b1, b2, etiq, (papier, encre) = _couleurs(fond)
     kick = bande(slide["kicker"], 64, 70, 62, *etiq, -3, mini=48) if slide.get("kicker") else ""
     num = texte(f"{index}/{total}", W - 70, H - 52, 28, "b", encre, "end")
+    if total == 1:                  # une affiche se signe, elle ne se numérote pas
+        num = signature(theme, papier)
     place = slide.get("place")
     g = slide["gabarit"]
     if g == "couverture":
@@ -395,14 +418,17 @@ def valider(spec, themes):
     errs = [f"champ obligatoire manquant : {f}" for f in
             ("client", "slug", "archetype", "pilier", "date_time", "cible", "slides", "caption") if not spec.get(f)]
     slides, photos, vues = spec.get("slides") or [], banque(theme), []
-    if not 4 <= len(slides) <= MAX_SLIDES:
+    affiche = spec.get("format") == "affiche"
+    if affiche and (len(slides) != 1 or slides[0].get("gabarit") != "scene"):
+        errs.append("une affiche, c'est une seule slide, de gabarit scene")
+    elif not affiche and not 4 <= len(slides) <= MAX_SLIDES:
         errs.append(f"{len(slides)} slides, il en faut 4 à {MAX_SLIDES}")
     for i, s in enumerate(slides, 1):
         g, avant = s.get("gabarit"), len(errs)
         if g not in GABARITS:
             errs.append(f"slide {i} : gabarit « {g} » inconnu (attendu : {', '.join(GABARITS)})")
             continue
-        if (i == 1) != (g == "couverture") or (i == len(slides)) != (g == "cta"):
+        if not affiche and ((i == 1) != (g == "couverture") or (i == len(slides)) != (g == "cta")):
             errs.append(f"slide {i} : la couverture ouvre et le cta ferme, une seule fois chacun")
         requis = {"couverture": ("chiffre", "photo"), "scene": ("objet", "photo", "body"),
                   "reflexes": ("items",), "cta": ("photo", "body")}[g] + ("title",)

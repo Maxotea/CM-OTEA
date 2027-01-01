@@ -1,0 +1,60 @@
+{
+  "client": "otea-production",
+  "slug": "2027-03-18-filmer-vos-locaux-en-juillet",
+  "date_time": "2027-03-18T12:00:00",
+  "temps_fort": "2027-07",
+  "cible": "communication et marque employeur : film tourné pendant l'été",
+  "origine": "carrousels/otea-filmakers/2026-12-09-ta-course-filmee-ce-que-je-te-demande.json",
+  "libelle": "Mini story · Filmer vos locaux l'été",
+  "scenes": [
+    {
+      "objet": "calendrier",
+      "photo": "maxime-rit-camera",
+      "kicker": "Films d'été",
+      "title": "En juillet, vos\nbureaux se vident",
+      "body": "Des locaux calmes, de la lumière : **l'idéal pour tourner**."
+    },
+    {
+      "objet": "deroule",
+      "photo": "maxime-camera-sourire",
+      "place": [
+        520,
+        1330,
+        580
+      ],
+      "kicker": "Dès le printemps",
+      "title": "On prépare,\npuis on tourne",
+      "titre_objet": "Le plan",
+      "lignes": [
+        [
+          "Mars",
+          "l'idée du film"
+        ],
+        [
+          "Avril",
+          "le repérage"
+        ],
+        [
+          "Mai",
+          "les accords"
+        ],
+        [
+          "Juillet",
+          "le tournage"
+        ]
+      ],
+      "entoure": 4,
+      "body": "On tourne au calme, **sans gêner vos équipes**."
+    },
+    {
+      "objet": "enveloppe",
+      "photo": "maxime-derriere-camera",
+      "title": "On filme chez\nvous cet été ?",
+      "body": "**Écrivez-nous en message**, nous préparons la suite avec vous.",
+      "message": [
+        "Vos locaux",
+        "votre projet"
+      ]
+    }
+  ]
+}

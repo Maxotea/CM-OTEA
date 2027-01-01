@@ -163,6 +163,9 @@ aucun crochet, aucun tiret cadratin, un texte qui déborde fait échouer le rend
 
 ### Le style « papier » (OTEA Production, 31/12/2026)
 
+**Depuis le 01/01/2027, il vaut pour tout le compte OTEA Production** : carrousels, posts à une image
+(`"format": "affiche"`, une slide) et stories (`scripts/mini_story.py`). Détail dans `clients/otea-production.md`.
+
 Adopté par Maxime le 31/12/2026 : l'ancien rendu montrait trop de texte. C'est le style par défaut du
 compte (`"style": "papier"` dans `themes.json`), rendu par `scripts/carrousel_papier.py`. Modèle :
 `carrousels/otea-production/2027-01-06-erreurs-captation-seminaire.json`.

@@ -1,0 +1,21 @@
+{
+  "client": "otea-production",
+  "slug": "2027-01-04-belle-semaine",
+  "date_time": "2027-01-04T10:00:00",
+  "libelle": "Story · Belle semaine",
+  "scenes": [
+    {
+      "objet": "enveloppe",
+      "photo": "maxime-camera-sourire",
+      "title": "Belle semaine\nà vos équipes",
+      "message": [
+        "Et si on",
+        "les filmait ?"
+      ],
+      "body": "Vos meilleurs ambassadeurs **sont déjà au bureau**.",
+      "kicker": "Lundi",
+      "fond": "orange",
+      "duree": 6
+    }
+  ]
+}
