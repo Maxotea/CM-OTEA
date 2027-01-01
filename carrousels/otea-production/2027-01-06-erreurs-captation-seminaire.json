@@ -1,0 +1,139 @@
+{
+  "client": "otea-production",
+  "slug": "2027-01-06-erreurs-captation-seminaire",
+  "archetype": "A2",
+  "pilier": "P1",
+  "date_time": "2027-01-06T12:00:00",
+  "cible": "Dirigeant ou responsable communication de PME qui organise un séminaire ou une convention au printemps et veut en garder un film utile",
+  "sujet": "Séminaires de printemps (mars, avril) : les erreurs de préparation qui gâchent la captation, publiées deux mois avant",
+  "slides": [
+    {
+      "gabarit": "couverture",
+      "kicker": "Séminaire d'entreprise",
+      "chiffre": "4",
+      "title": "Erreurs qui gâchent\nle film de votre séminaire",
+      "body": "Et comment les éviter",
+      "photo": "40"
+    },
+    {
+      "gabarit": "scene",
+      "objet": "calendrier",
+      "title": "Le film se joue\navant le jour J",
+      "body": "Votre séminaire de printemps se prépare maintenant. Sa captation aussi : le jour même, **il est trop tard** pour corriger.",
+      "photo": "26",
+      "date": "2027-04-15"
+    },
+    {
+      "gabarit": "scene",
+      "objet": "deroule",
+      "kicker": "Erreur 1",
+      "title": "Briefer le vidéaste\nen dernier",
+      "body": "Sans le déroulé, il découvre les temps forts en même temps que la salle. **Envoyez-le dès qu'il existe.**",
+      "photo": "tablette-regie",
+      "lignes": [
+        [
+          "9 h",
+          "Accueil"
+        ],
+        [
+          "10 h",
+          "Ouverture"
+        ],
+        [
+          "11 h",
+          "Remise des prix"
+        ],
+        [
+          "12 h",
+          "Déjeuner"
+        ],
+        [
+          "14 h",
+          "Ateliers"
+        ]
+      ],
+      "entoure": 3
+    },
+    {
+      "gabarit": "scene",
+      "objet": "ondes",
+      "kicker": "Erreur 2",
+      "title": "Négliger le son",
+      "body": "Une belle image avec un son de salle ne se rattrape pas au montage. Prévoyez **un micro par intervenant**.",
+      "photo": "19"
+    },
+    {
+      "gabarit": "scene",
+      "objet": "tirages",
+      "kicker": "Erreur 3",
+      "title": "Tout filmer,\nsans objectif",
+      "body": "Aftermovie, résumé pour les absents, extraits pour LinkedIn : **chaque usage demande ses plans**. Décidez avant.",
+      "photo": "05",
+      "tirages": [
+        {
+          "photo": "salle-applaudit",
+          "texte": "Aftermovie"
+        },
+        {
+          "photo": "20",
+          "texte": "Résumé"
+        },
+        {
+          "photo": "03",
+          "texte": "LinkedIn",
+          "cote": "droite"
+        }
+      ]
+    },
+    {
+      "gabarit": "scene",
+      "objet": "invitation",
+      "kicker": "Erreur 4",
+      "title": "Ne prévenir\npersonne",
+      "body": "Un participant surpris par la caméra se ferme. **Annoncez le tournage** dès l'invitation, avec l'autorisation d'image.",
+      "photo": "09",
+      "message": [
+        "Ce jour-là,",
+        "nous filmons."
+      ]
+    },
+    {
+      "gabarit": "reflexes",
+      "kicker": "À enregistrer",
+      "title": "4 réflexes\navant le jour J",
+      "items": [
+        {
+          "picto": "deroule",
+          "texte": "Le déroulé\nenvoyé"
+        },
+        {
+          "picto": "micro",
+          "texte": "Un micro\npar voix"
+        },
+        {
+          "picto": "cible",
+          "texte": "Un usage\ndécidé"
+        },
+        {
+          "picto": "enveloppe",
+          "texte": "Des invités\nprévenus"
+        }
+      ]
+    },
+    {
+      "gabarit": "cta",
+      "title": "Un séminaire\nau printemps ?",
+      "body": "Préparons sa captation maintenant : **écrivez-nous en message.**",
+      "photo": "gimbal-golf"
+    }
+  ],
+  "caption": "🎤 Votre séminaire de printemps se filmera le jour J. Sa captation, elle, se prépare maintenant.\n\n4 erreurs qui gâchent le film d'un événement d'entreprise, et le réflexe qui corrige chacune. À garder pour votre prochain brief. Faites défiler.\n\n💼 Un séminaire en mars ou en avril ? Écrivez-nous en message.",
+  "hashtags": [
+    "#seminaire",
+    "#evenementdentreprise",
+    "#captationvideo",
+    "#oteaproduction"
+  ],
+  "note": "Créé le 28/12/2026 par la routine du lundi (semaine du 4 janvier vide). Fonds : banque HOME SANFAUTE, crédit posé d'office. Slides refaites le 31/12/2026 en papier découpé, style validé par Maxime.",
+  "style": "papier"
+}

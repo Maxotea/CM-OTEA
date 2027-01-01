@@ -99,6 +99,7 @@
   },
   "otea-production": {
     "nom": "OTEA PRODUCTION",
+    "style": "papier",
     "networks": [
       "instagram",
       "facebook",

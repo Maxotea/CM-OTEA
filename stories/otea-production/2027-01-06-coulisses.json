@@ -1,0 +1,22 @@
+{
+  "client": "otea-production",
+  "slug": "2027-01-06-coulisses",
+  "date_time": "2027-01-06T10:00:00",
+  "libelle": "Story · Coulisses",
+  "scenes": [
+    {
+      "objet": "clap",
+      "photo": "fx3",
+      "title": "Avant\n« Moteur »",
+      "items": [
+        "Caméra",
+        "Son",
+        "Lumière"
+      ],
+      "body": "Tout est réglé **avant que vous arriviez**.",
+      "kicker": "Coulisses",
+      "fond": "creme",
+      "duree": 6
+    }
+  ]
+}

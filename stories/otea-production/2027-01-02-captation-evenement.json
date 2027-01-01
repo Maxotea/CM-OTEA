@@ -1,0 +1,22 @@
+{
+  "client": "otea-production",
+  "slug": "2027-01-02-captation-evenement",
+  "date_time": "2027-01-02T10:00:00",
+  "libelle": "Story · Captation événement",
+  "scenes": [
+    {
+      "objet": "clap",
+      "photo": "gimbal-golf",
+      "title": "Votre événement\ndure un jour",
+      "items": [
+        "Aftermovie",
+        "Interviews",
+        "Extraits"
+      ],
+      "body": "Le film, lui, **sert toute l'année**.",
+      "kicker": "Captation événement",
+      "fond": "orange",
+      "duree": 6
+    }
+  ]
+}

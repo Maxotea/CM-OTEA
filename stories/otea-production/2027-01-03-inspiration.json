@@ -1,0 +1,22 @@
+{
+  "client": "otea-production",
+  "slug": "2027-01-03-inspiration",
+  "date_time": "2027-01-03T10:00:00",
+  "libelle": "Story · Inspiration",
+  "scenes": [
+    {
+      "objet": "bulles",
+      "photo": "studio-21",
+      "title": "Une vidéo part\nd'une personne",
+      "items": [
+        "Un regard",
+        "Un geste",
+        "Une voix"
+      ],
+      "body": "Le reste, **c'est du décor**.",
+      "kicker": "Inspiration",
+      "fond": "sauge",
+      "duree": 6
+    }
+  ]
+}

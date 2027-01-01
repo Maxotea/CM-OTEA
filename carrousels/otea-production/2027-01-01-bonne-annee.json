@@ -1,0 +1,27 @@
+{
+  "client": "otea-production",
+  "slug": "2027-01-01-bonne-annee",
+  "format": "affiche",
+  "archetype": "voeux",
+  "pilier": "P5",
+  "date_time": "2027-01-01T18:00:00",
+  "cible": "Clients et équipes filmées en 2026",
+  "sujet": "Vœux 2027",
+  "slides": [
+    {
+      "gabarit": "scene",
+      "objet": "voeux",
+      "fond": "orange",
+      "annee": 2027,
+      "photo": "studio-8",
+      "title": "Bonne année",
+      "body": "Un seul vœu : que vos vidéos ressemblent à **celles et ceux** qui font votre entreprise.",
+      "place": [
+        440,
+        1400,
+        1310
+      ]
+    }
+  ],
+  "caption": "🎬 Bonne année 2027.\n\nMerci à toutes les équipes qui nous ont ouvert leurs portes en 2026 : les plateaux d'interview, les ateliers, les salons, les prises de parole devant une salle pleine.\n\nPour cette année, un seul vœu : que vos vidéos ressemblent à celles et ceux qui font votre entreprise. Pas à une banque d'images.\n\n💼 Un projet vidéo pour 2027 ? Écrivez-nous en message.\n\n#bonneannee2027 #videoentreprise #productionaudiovisuelle #oteaproduction"
+}

@@ -1,0 +1,40 @@
+{
+  "client": "otea-production",
+  "slug": "2027-02-16-evenements-de-juin",
+  "date_time": "2027-02-16T12:00:00",
+  "temps_fort": "2027-06",
+  "cible": "communication et événementiel : conventions et soirées de juin",
+  "origine": "carrousels/otea-filmakers/2026-11-18-images-de-course-idees-recues.json",
+  "libelle": "Mini story · Événements de juin",
+  "scenes": [
+    {
+      "objet": "barre",
+      "photo": "maxime-rit-camera",
+      "kicker": "Événements de juin",
+      "title": "Ce qu'on entend\nchaque printemps",
+      "items": [
+        "On verra le film après",
+        "Un téléphone suffira",
+        "Le son de la salle ira"
+      ],
+      "body": "Un événement ne se rejoue pas. **Son film se prépare avant.**"
+    },
+    {
+      "objet": "calendrier",
+      "photo": "maxime-derriere-camera",
+      "kicker": "Le bon moment",
+      "title": "Juin se prépare\nen février",
+      "body": "Intervenants, lumière, son : on a **le temps de bien faire**."
+    },
+    {
+      "objet": "enveloppe",
+      "photo": "40",
+      "title": "Un événement\nen juin ?",
+      "body": "**Écrivez-nous en message** avec la date et le lieu.",
+      "message": [
+        "Votre date",
+        "votre lieu"
+      ]
+    }
+  ]
+}

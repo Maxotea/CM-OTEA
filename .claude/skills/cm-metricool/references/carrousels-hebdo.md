@@ -1,6 +1,8 @@
 # Carrousel hebdomadaire — un par semaine, par client
 
-Depuis août 2026, **chaque compte client publie un carrousel par semaine**. C'est le format qui
+**⛔ Exception : Otea Filmakers, plus jamais de carrousel (Maxime, 28/12/2026).** `scripts/publier.py` les refuse (`SANS_CARROUSEL`).
+
+Depuis août 2026, **chaque autre compte client publie un carrousel par semaine**. C'est le format qui
 produit le plus de sauvegardes et de partages — deux signaux qui portent bien plus loin qu'un like,
 et les seuls qui font sortir un post de l'audience déjà acquise.
 
@@ -143,6 +145,8 @@ existe et sert le sujet — jamais une photo IA présentée comme un résultat c
 
 ### Le style « educatif » (Otea Filmakers, 08/11/2026)
 
+**Arrêté pour Filmakers le 28/12/2026 : ce compte ne publie plus de carrousel.**
+
 Pour les séries pédagogiques de Filmakers (programme `plans/otea/2026-11-filmakers-educatif.md`), un
 spec peut porter `"style": "educatif"`. Le rendu passe alors par `scripts/carrousel_educatif.py` : chaque
 slide est posée comme l'écran d'une caméra (repères de viseur, « REC » sur la couverture, mentions
@@ -156,6 +160,24 @@ Typographique par construction : pas de champ `photo`, les images de compétitio
 aux stories. Tout le reste de la doctrine s'applique : 8 slides, 40 mots, deux accents `**ainsi**`,
 aucun crochet, aucun tiret cadratin, un texte qui déborde fait échouer le rendu. Mêmes sorties
 (slides, `caption.txt`, `manifest.json` avec `style`), même planification par `publier.py`.
+
+### Le style « papier » (OTEA Production, 31/12/2026)
+
+**Depuis le 01/01/2027, il vaut pour tout le compte OTEA Production** : carrousels, posts à une image
+(`"format": "affiche"`, une slide) et stories (`scripts/mini_story.py`). Détail dans `clients/otea-production.md`.
+
+Adopté par Maxime le 31/12/2026 : l'ancien rendu montrait trop de texte. C'est le style par défaut du
+compte (`"style": "papier"` dans `themes.json`), rendu par `scripts/carrousel_papier.py`. Modèle :
+`carrousels/otea-production/2027-01-06-erreurs-captation-seminaire.json`.
+
+- **Une idée, un visuel** : chaque slide montre sa phrase avec un objet en papier et une vraie photo
+  détourée en noir et blanc. Jamais une slide de texte seul, jamais d'image générée, jamais deux fois la même photo.
+- **Gabarits** : `couverture` (grand `chiffre`), `scene` (`objet` : `calendrier`, `deroule`, `ondes`,
+  `tirages`, `invitation`), `reflexes` (4 `items`), `cta`. Titre en une ou deux lignes, séparées par `\n`.
+- **Sujet sans objet adapté** : ajouter une fonction dans `SCENES`, plutôt que recycler un objet hors sujet.
+- **Nouvelle photo** : la découper sur le Mac avec `python3 scripts/decoupe-papier.py <client> <clé> <original>`,
+  puis regarder le résultat (visage, mains, objectif). La découpe est versionnée dans `assets/decoupes/`.
+- Le rendu utilise Chrome ; `--check` mesure les textes sans lui.
 
 ## 7. Production
 

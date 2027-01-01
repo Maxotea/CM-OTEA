@@ -5206,5 +5206,124 @@
       "source": "appli Photos, iPhone 15 Pro Max",
       "fichier": "medias/otea-production/nouvelles-2026-10/20261006-camera-filme-conference-avignon.jpg"
     }
+  ],
+  "_doc_photos_papier": "Photos vues et validées par Maxime sur la maquette papier découpé du 31/12/2026, réservées à ce style (scripts/carrousel_papier.py) : pas de fond 4:5 ni de version story.",
+  "photos_papier": [
+    {
+      "cle": "gimbal-golf",
+      "drive_nom": "HOME-SANFAUTE-260506-153801-01231.jpg",
+      "sujet": "Vidéaste en casquette blanche qui opère un gimbal",
+      "provenance": "client",
+      "credit": "Jean-Philippe Homé-Sanfaute, photographe (shooting commandé par OTEA Production)"
+    },
+    {
+      "cle": "tablette-regie",
+      "drive_nom": "HOME-SANFAUTE-260911-123838-03685.jpg",
+      "sujet": "Vidéaste en t-shirt noir, tablette en main, en régie",
+      "provenance": "client",
+      "credit": "Jean-Philippe Homé-Sanfaute, photographe (shooting commandé par OTEA Production)"
+    },
+    {
+      "cle": "salle-applaudit",
+      "drive_nom": "HOME-SANFAUTE-251003-075414-4347.jpg",
+      "sujet": "Salle d'événement : intervenant qui applaudit devant le public",
+      "provenance": "client",
+      "credit": "Jean-Philippe Homé-Sanfaute, photographe (shooting commandé par OTEA Production)"
+    },
+    {
+      "cle": "maxime-derriere-camera",
+      "drive_nom": "20260702-maxime-derriere-camera.jpg",
+      "sujet": "Maxime penché derrière la caméra",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Jean-Philippe Homé-Sanfaute, photographe (shooting commandé par OTEA Production)"
+    },
+    {
+      "cle": "maxime-rit-camera",
+      "drive_nom": "20260702-maxime-rit-camera.jpg",
+      "sujet": "Maxime éclate de rire",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Jean-Philippe Homé-Sanfaute, photographe (shooting commandé par OTEA Production)"
+    },
+    {
+      "cle": "maxime-camera-sourire",
+      "drive_nom": "20260702-maxime-camera-sourire.jpg",
+      "sujet": "Maxime à côté de sa caméra, sourire",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Jean-Philippe Homé-Sanfaute, photographe (shooting commandé par OTEA Production)"
+    },
+    {
+      "cle": "fx3",
+      "drive_nom": "20250114-fx3-poignee-xlr-table.jpg",
+      "sujet": "Sony FX3 avec poignée XLR",
+      "provenance": "client",
+      "visible": "personne"
+    },
+    {
+      "cle": "studio-4",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-4.jpg",
+      "sujet": "Maxime en studio : grand sourire, blouson, coude sur la table",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
+    },
+    {
+      "cle": "studio-3",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-3.jpg",
+      "sujet": "Maxime en studio : regard caméra, blouson",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
+    },
+    {
+      "cle": "studio-8",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-8.jpg",
+      "sujet": "Maxime en studio : assis, sourire, blouson",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
+    },
+    {
+      "cle": "studio-26",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-26.jpg",
+      "sujet": "Maxime en studio : lunettes futuristes et casque, tête levée",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
+    },
+    {
+      "cle": "studio-30",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-30.jpg",
+      "sujet": "Maxime en studio : doigt sur la bouche, clin d'œil, casque",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
+    },
+    {
+      "cle": "studio-66",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-66.jpg",
+      "sujet": "Maxime en studio : joue dans la main, moue",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
+    },
+    {
+      "cle": "studio-68",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-68.jpg",
+      "sujet": "Maxime en studio : mains en avant, regard caméra",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
+    },
+    {
+      "cle": "studio-21",
+      "drive_nom": "portrait-pro-videaste-independant-agnes-colombo-photographe-paris-21.jpg",
+      "sujet": "Maxime en studio : main sur la joue, regard en coin",
+      "provenance": "client",
+      "visible": "Maxime",
+      "credit": "Agnès Colombo, photographe (séance studio du 28/03/2025)"
+    }
   ]
 }

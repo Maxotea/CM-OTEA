@@ -1,0 +1,27 @@
+{
+  "client": "otea-production",
+  "slug": "2027-01-10-restez-vous-meme",
+  "date_time": "2027-01-10T10:00:00",
+  "libelle": "Story · Inspiration",
+  "scenes": [
+    {
+      "objet": "barre",
+      "photo": "studio-8",
+      "title": "Face caméra,\nrestez vous-même",
+      "items": [
+        "Texte récité",
+        "Ton figé",
+        "Sourire forcé"
+      ],
+      "body": "Une phrase sincère **vaut mieux qu'un script**.",
+      "kicker": "Inspiration",
+      "fond": "sauge",
+      "duree": 6,
+      "place": [
+        590,
+        1560,
+        930
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "client": "otea-production",
+  "slug": "2027-01-08-tournage-sans-bloquer",
+  "format": "affiche",
+  "archetype": "affiche",
+  "pilier": "P1",
+  "date_time": "2027-01-08T12:00:00",
+  "cible": "Dirigeant ou RH qui craint de bloquer ses bureaux",
+  "sujet": "Tourner en entreprise sans arrêter le travail",
+  "slides": [
+    {
+      "gabarit": "scene",
+      "objet": "deroule",
+      "fond": "creme",
+      "photo": "studio-30",
+      "titre_objet": "Le tournage",
+      "lignes": [
+        [
+          "9 h",
+          "Une pièce"
+        ],
+        [
+          "10 h",
+          "Passage 1"
+        ],
+        [
+          "11 h",
+          "Passage 2"
+        ],
+        [
+          "12 h",
+          "Passage 3"
+        ]
+      ],
+      "title": "On tourne.\nVos équipes travaillent.",
+      "body": "Une seule pièce, des passages calés à l'avance. **Le reste de l'open space** continue."
+    }
+  ],
+  "caption": "🎥 « Combien de temps allez-vous bloquer nos bureaux ? »\n\nC'est la question qu'on nous pose avant chaque tournage en entreprise. La réponse tient à la préparation : un repérage en amont, un plateau installé dans une seule pièce, des passages calés à l'avance. Chacun vient à son tour, puis retourne à son poste.\n\nLe reste de l'open space continue de travailler. C'est d'ailleurs ce qu'on vient filmer : votre entreprise telle qu'elle est.\n\n💼 Un tournage dans vos locaux en 2027 ? Écrivez-nous en message.\n\nPhoto : Agnès Colombo\n\n#videoentreprise #tournage #marqueemployeur #oteaproduction"
+}

@@ -9,6 +9,8 @@ metadata:
 
 # Récap photo du mois
 
+**⛔ 28/12/2026 : arrêté sur Otea Filmakers (plus jamais de carrousel sur ce compte). Continue sur OTEA Production.**
+
 **Demande de Maxime, 22/10/2026** : « Rajoute un to-do à faire tous les fins de mois, un récap
 photo que tu récupères dans ma galerie, dans ce que j'ai fait, dans mes projets, photo prise avec
 mon iPhone ou des tournages aussi […] publié sur les comptes OTEA Production et OTEA Filmakers

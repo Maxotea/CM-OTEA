@@ -1,0 +1,22 @@
+{
+  "client": "otea-production",
+  "slug": "2027-01-05-idee-video",
+  "date_time": "2027-01-05T10:00:00",
+  "libelle": "Story · Idée vidéo",
+  "scenes": [
+    {
+      "objet": "bulles",
+      "photo": "tablette-regie",
+      "title": "Filmez\nun métier",
+      "items": [
+        "Un geste",
+        "Une personne",
+        "Une minute"
+      ],
+      "body": "Raconté par **celle ou celui qui l'exerce**.",
+      "kicker": "Idée vidéo",
+      "fond": "encre",
+      "duree": 6
+    }
+  ]
+}

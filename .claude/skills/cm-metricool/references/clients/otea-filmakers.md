@@ -8,10 +8,16 @@
 ## Écrire HYROX (Maxime, 18/11/2026)
 « Combien d'HYROX », « il a fait un HYROX », « des HYROX ». Avec une ville : « trois images de l'HYROX de Bordeaux », « à l'HYROX de Rome », « tu cours l'HYROX de Paris ». Jamais « de HYROX », « le HYROX », « au HYROX », ni « HYROX Bordeaux » au milieu d'une phrase (seuls les hashtags gardent #hyroxbordeaux). « en HYROX » (la discipline) reste correct. Vaut pour les légendes, le texte des cartes et les textes alternatifs.
 
+## ⛔ Plus jamais de carrousel (Maxime, 28/12/2026, prime sur tout le reste)
+« Sur OTEA FileMakers, ne plus jamais mettre de carrousel. »
+- Aucun post à plusieurs images, sur aucun réseau : ni mercredi, ni éducatif, ni récap du mois, ni bilan. Un Reel, sinon une photo seule.
+- Pas de carte de texte seul non plus (01/01/2027) : « 365 jours et une carte vide », texte sur fond uni, est sortie ce jour-là à 18 h et Maxime l'a prise pour un carrousel de plus. Un Reel, sinon une vraie photo ; sans l'un ni l'autre, laisser le créneau vide et le signaler.
+- Les mentions de carrousel plus bas dans cette fiche sont de l'historique, pas des consignes.
+
 ## Format : la vidéo d'abord (Maxime, 23/11/2026)
 « Un carrousel, ça marche pas. La story aussi, c'est pas utile. Il faut faire des vidéos. » Il précise qu'il le répète « presque à chaque fois ».
 - Toute com, annonce ou offre de ce compte sort en **Reel** : une vraie vidéo montée depuis ses rushs ou ses films finis, avec du texte à l'écran. Ni carrousel ni story à la place, et pas de carrousel « en attendant ».
-- Carrousel ou story seulement s'il le demande expressément.
+- Story seulement s'il le demande expressément. Carrousel : jamais.
 - Le fichier du Reel reste muet (règle du 21/10/2026 : la musique se pose dans Instagram), la relève l'envoie donc en notification.
 - Texte des cartons sans « je » quand un athlète est visible à l'image ; « on y sera » convient.
 - **HYROX de Londres, vendredi 4 décembre 2026** : déplacement validé le 23/11. Reel d'annonce de 13,8 s (uuid 7945899488570656173, 24/11 12:30), qui renvoie vers oteafilmakers.com (lien en bio) et non plus vers les messages. Le carrousel et les deux stories créés d'abord ont été écartés : les stories (uuids -7232213809446695145 et 2260121788797177737) portent « [À SUPPRIMER] » et restent retenues par le garde-fou des placeholders.
@@ -50,7 +56,7 @@ système motion design et posts. Plan complet : `plans/otea/2026-11-filmakers-ed
   08/11), et s'entend seule sous les cartes d'ouverture et de fin. Première séance de tournage des
   huit épisodes : lundi 09/11/2026, 9 h à 10 h (`plans/otea/reels/educatif/TOURNAGE-2026-11-09.md`).
   Question binaire en fin, un appel à écrire en message sur quatre au plus.
-- **1 carrousel éducatif stylisé par semaine** (mercredi 18 h), style `educatif` de `carrousel.py`
+- **ARRÊTÉ le 28/12/2026** : 1 carrousel éducatif stylisé par semaine (mercredi 18 h), style `educatif` de `carrousel.py`
   (viseur, numéro en filigrane, chiffre géant, duel, CTA inversé, grain 18, Space Mono) : specs dans
   `carrousels/otea-filmakers/`, saison 1 les 18/11, 02/12, 09/12 et 16/12. Typographiques, sans photo.
 - Faits à confirmer par Maxime avant tournage (crochets des scripts) : heure d'arrivée dans l'arène,
@@ -120,7 +126,7 @@ Décidé avec Maxime le 13/10/2026 sur les chiffres Metricool : les reels HYROX 
 ## Ligne éditoriale
 - Angle : marque perso du réalisateur — parcours, vie de vidéaste-voyageur, storytelling personnel, communauté. Pas de pitch B2B entreprise (ça, c'est OTEA PRODUCTION) ; l'offre athlètes est permise dans la limite du cap du 13/10.
 - Ton : première personne "je", tutoiement de l'audience, intime, cinématique, passionné. Réflexion sur le métier, la lumière, la liberté/discipline, le voyage.
-- Priorité format : REEL (marque visuelle créative). Mix reels + posts feed réflexifs/carrousels.
+- Priorité format : REEL (marque visuelle créative). Mix reels + posts feed réflexifs à photo seule, jamais de carrousel.
 - ⚠️ Règle "jamais inventer" renforcée : c'est une voix PERSO. Ne jamais fabriquer de faux souvenir/voyage/anecdote précis. Là où un vrai vécu est nécessaire, laisser un [crochet] à remplir par Maxime.
 - Piliers : P1 craft/coulisses métier · P2 voyage/lieux/lumière · P3 mindset créatif/vie de créateur · P4 saisonnalité (rentrée, automne, golden hour) · P5 communauté/questions.
 
@@ -187,7 +193,7 @@ Journaux complets : scratchpad de la session, `relance/` (état, exécution, ani
   Après tout `bulk_replace_posts` sur ce compte, relire `tiktokData` : l'action le perd.
 
 ## Rendez-vous mensuel
-- **Récap photo du mois** (demande de Maxime, 22/10/2026) : chaque dernier jour du mois à 18:00, un carrousel de 6 à 10 vraies photos du mois, « je », tutoiement, intime, Instagram seul. Préparé le 28 par la tâche Cowork `recap-photo-mois`, publié par la relève. Aucune personne d'autre que Maxime.
+- **ARRÊTÉ le 28/12/2026 (carrousel)** : récap photo du mois (demande de Maxime, 22/10/2026) : chaque dernier jour du mois à 18:00, un carrousel de 6 à 10 vraies photos du mois, « je », tutoiement, intime, Instagram seul. Préparé le 28 par la tâche Cowork `recap-photo-mois`, publié par la relève. Aucune personne d'autre que Maxime.
 
 ## Jeu concours HYROX Paris (04/11 au 11/11/2026)
 

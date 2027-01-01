@@ -1,0 +1,22 @@
+{
+  "client": "otea-production",
+  "slug": "2027-01-07-le-conseil",
+  "date_time": "2027-01-07T10:00:00",
+  "libelle": "Story · Le conseil",
+  "scenes": [
+    {
+      "objet": "barre",
+      "photo": "studio-66",
+      "title": "Une vidéo,\nun message",
+      "items": [
+        "Tout dire",
+        "Plaire à tous",
+        "Faire long"
+      ],
+      "body": "Gardez une seule idée, **c'est elle qu'on retient**.",
+      "kicker": "Le conseil",
+      "fond": "sauge",
+      "duree": 6
+    }
+  ]
+}

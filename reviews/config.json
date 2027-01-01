@@ -69,7 +69,14 @@
       "actif": false,
       "validation_auto": true,
       "medias_retenus": [
-        "static.metricool.com/zapier/202607/"
+        "static.metricool.com/zapier/202607/",
+        "4ff728a1-e977-4664-a6f8-7b1d07e5f789",
+        "cdfb0995-72f3-45f3-8308-e93351f77400",
+        "18f768b2-0423-482a-83ab-9fd291450191",
+        "40981ccd-65fb-40b0-83e7-3f4621d9f195",
+        "a6fad937-5f23-4721-8892-850564052475",
+        "e0fea68c-6a29-4feb-92a2-29b6818131a0",
+        "93502d21-0445-4576-bfbe-79fb4347ec73"
       ],
       "drive_dossier": "1GeMYG_myNbXPTY9W3K8YLdSAm2jJwofw",
       "drive_archives": "1JQI4xUCI1yuZ2MfBCNiv_UjXbScFIDfB",
@@ -78,7 +85,7 @@
         "1WAhFpk-WHlTqjn8-zaZbfc5P-1o-gEYqgsfK7jAEADo",
         "14UJlJKm4hCN2PP3yyA4eY1ae4okdQoaGjnmepvr7WIg"
       ],
-      "note": "SORTI DU CIRCUIT le 07/10/2026 : Maxime est le client de ce compte, « tu peux considérer que c'est validé à chaque fois, car c'est moi ». Plus de tableau à générer ni à relever ; dossier et tableaux des 12-10 et 19-10 conservés tels quels. validation_auto : à chaque relève, les brouillons des 14 jours à venir passent en publication automatique (garde-fous : média, placeholders, tiret cadratin, note de tournage), voir valider_auto dans scripts/review.py. medias_retenus : les visuels IA téléversés en juillet (11 posts gardés en IA le 29/07, faute de vraie photo correspondante) ne partent jamais seuls, il faut leur mettre une vraie photo. Historique : jusqu'au 07/10/2026 Maxime validait directement dans Metricool ; depuis, même circuit que Pierre Huiban à sa demande (« faire le même process pour OTEA Production et OTEA Filmakers ») : dossier Validation hebdo créé le 07/10, deux semaines ouvertes. A servi de banc d'essai réel le 08/08/2026 (post 359735766).",
+      "note": "SORTI DU CIRCUIT le 07/10/2026 : Maxime est le client de ce compte, « tu peux considérer que c'est validé à chaque fois, car c'est moi ». Plus de tableau à générer ni à relever ; dossier et tableaux des 12-10 et 19-10 conservés tels quels. validation_auto : à chaque relève, les brouillons des 14 jours à venir passent en publication automatique (garde-fous : média, placeholders, tiret cadratin, note de tournage), voir valider_auto dans scripts/review.py. medias_retenus : les visuels IA téléversés en juillet (11 posts gardés en IA le 29/07, faute de vraie photo correspondante) ne partent jamais seuls, il faut leur mettre une vraie photo. Historique : jusqu'au 07/10/2026 Maxime validait directement dans Metricool ; depuis, même circuit que Pierre Huiban à sa demande (« faire le même process pour OTEA Production et OTEA Filmakers ») : dossier Validation hebdo créé le 07/10, deux semaines ouvertes. A servi de banc d'essai réel le 08/08/2026 (post 359735766). Depuis le 01/01/2027, medias_retenus tient aussi les sept vidéos story de l'ancien style (règle « papier découpé partout »).",
       "en_attente": [
         {
           "uuid": "4264688611609431379",
@@ -117,6 +124,10 @@
         {
           "uuid": "-9094865110623498983",
           "motif": "Reel « 15 rounds, et Rocky perd » du mar 22/12 18h (veille trends du 16/12/2026) : athlètes reconnaissables, à valider par Maxime avant publication"
+        },
+        {
+          "uuid": "8784440210776475613",
+          "motif": "Reel « 2027 sera ton année » du jeu 31/12 12h (veille trends du 24/12/2026) : athlètes reconnaissables, à valider par Maxime avant publication"
         },
         {
           "uuid": "6417583479028599017",

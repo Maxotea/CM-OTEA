@@ -3,6 +3,8 @@
 import sys
 from pathlib import Path
 
+import pytest
+
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import publier  # noqa: E402
 
@@ -52,3 +54,11 @@ def test_normaliser_accepte_les_formes_de_reponse_connues(monkeypatch):
 
 def test_blog_ids_sont_uniques():
     assert len(set(publier.BLOG_IDS.values())) == len(publier.BLOG_IDS)
+
+
+def test_jamais_de_carrousel_sur_otea_filmakers(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(publier, "_req", lambda *a, **k: pytest.fail("appel réseau"))
+    spec = tmp_path / "spec.json"
+    spec.write_text('{"client": "otea-filmakers", "slug": "x"}', encoding="utf-8")
+    assert publier.publier(spec) is None
+    assert "ignoré" in capsys.readouterr().out

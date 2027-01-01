@@ -61,6 +61,9 @@ def test_reseaux_du_abrege_et_tolere_l_inconnu():
     ("Résultat : [À COMPLÉTER]", True),
     ("[STAT] % des golfeurs", True),
     ("un [lien] en minuscules n'est pas un placeholder", False),
+    ("[Pourquoi je filme, l'histoire derrière OTEA Filmakers : à écrire avec tes mots]", True),
+    ("[Ce que je veux garder en 2027 : à compléter]", True),
+    ("[La pièce que je n'oublie jamais, et pourquoi : À confirmer par Maxime]", True),
     ("aucun crochet ici", False),
     ("", False),
 ])

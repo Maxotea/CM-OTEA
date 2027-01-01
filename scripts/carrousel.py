@@ -485,13 +485,20 @@ def load_themes():
     return json.loads(THEMES_PATH.read_text(encoding="utf-8"))
 
 
+def style_du_spec(spec, themes):
+    """Le style du spec, sinon celui du compte (themes.json), sinon le classique."""
+    return spec.get("style") or (themes.get(spec.get("client")) or {}).get("style") or "classique"
+
+
 def validate(spec, themes, path):
     # Le style « educatif » (séries pédagogiques d'Otea Filmakers) a ses propres gabarits
     # et sa propre validation : scripts/carrousel_educatif.py. Mêmes sorties, même
     # planification, seule la mise en page change.
-    if spec.get("style") == "educatif":
-        import carrousel_educatif
-        errs = carrousel_educatif.valider(spec, themes)
+    # Le style « papier » (papier découpé, OTEA Production, 31/12/2026) aussi : scripts/carrousel_papier.py.
+    style = style_du_spec(spec, themes)
+    if style in ("educatif", "papier"):
+        import importlib
+        errs = importlib.import_module(f"carrousel_{style}").valider(spec, themes)
         if errs:
             raise ValueError(f"{path.name} :\n  - " + "\n  - ".join(errs))
         return spec
@@ -568,13 +575,24 @@ def render_spec(path, themes, check_only=False):
     slides = spec["slides"]
     out = ROOT / "medias" / spec["client"] / "carrousels" / spec["slug"]
 
-    if spec.get("style") == "educatif":
+    style = style_du_spec(spec, themes)
+    fonds, cles_photos = None, []
+    if style == "papier":
+        import carrousel_papier
+        fonds = carrousel_papier.banque(theme)
+        cles_photos = carrousel_papier.photos_du_spec(spec)
+
+        def rendre(slide, i, n):
+            # en --check, valider() a déjà mesuré les textes : pas besoin de Chrome
+            return None if check_only else carrousel_papier.rendre_slide(spec, slide, theme, i, n)
+    elif style == "educatif":
         import carrousel_educatif
 
         def rendre(slide, i, n):
             return carrousel_educatif.rendre_slide(spec, slide, theme, i, n)
     else:
         fonds = charger_manifeste(theme)
+        cles_photos = [s.get("photo") for s in slides]
 
         def rendre(slide, i, n):
             return render_slide(slide, theme, i, n, spec["slug"], fonds)
@@ -593,7 +611,7 @@ def render_spec(path, themes, check_only=False):
 
     caption = spec["caption"].strip()
     # le photographe d'une photo de fond est crédité d'office (règle du 06/11/2026)
-    utilisees = [fonds[s["photo"]] for s in slides if fonds and s.get("photo") in fonds]
+    utilisees = [fonds[c] for c in cles_photos if fonds and c in fonds]
     reseaux = spec.get("networks", theme.get("networks", ["instagram"]))
     # une seule légende part sur tous les réseaux : formule Instagram, sauf compte LinkedIn seul
     principal = "linkedin" if reseaux == ["linkedin"] else "instagram"
@@ -613,7 +631,7 @@ def render_spec(path, themes, check_only=False):
         "slug": spec["slug"],
         "archetype": spec["archetype"],
         "pilier": spec["pilier"],
-        "style": spec.get("style", "classique"),
+        "style": style,
         "date_time": spec["date_time"],
         "networks": spec.get("networks", theme.get("networks", ["instagram"])),
         "type": "POST",

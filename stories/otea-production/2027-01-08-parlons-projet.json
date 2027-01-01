@@ -1,0 +1,27 @@
+{
+  "client": "otea-production",
+  "slug": "2027-01-08-parlons-projet",
+  "date_time": "2027-01-08T10:00:00",
+  "libelle": "Story · Parlons projet",
+  "scenes": [
+    {
+      "objet": "bulles",
+      "photo": "maxime-rit-camera",
+      "title": "Un projet vidéo\nen tête ?",
+      "body": "**Écrivez-nous en message**, on le cadre ensemble.",
+      "kicker": "Parlons projet",
+      "fond": "orange",
+      "duree": 6,
+      "place": [
+        640,
+        1330,
+        690
+      ],
+      "items": [
+        "Un appel",
+        "Un devis",
+        "Un tournage"
+      ]
+    }
+  ]
+}

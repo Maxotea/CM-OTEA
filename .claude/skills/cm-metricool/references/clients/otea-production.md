@@ -37,6 +37,24 @@ Décidé avec Maxime le 13/10/2026 sur les chiffres Metricool (81 abonnés Insta
 - ⚠️ **PIÈGE API : le PUT scheduler Metricool ne remplace PAS le média** — il répond 200 mais recrée parfois le post sous un nouvel ID (fantômes/doublons). Pour changer un visuel : **`bulk_replace_posts`** (code action : crée le nouveau post avec média + heure Paris exacte, puis supprime l'ancien) + `bulk_delete_posts` pour nettoyer. Ne JAMAIS utiliser bulk_update_post_media (retirée de la méthode).
 - Méthode : recréation via `schedule_post` (pas d'action « attacher média par URL » ; `upload_image_attach_post` existe mais exige le base64, non exploitable à l'échelle). Bug +7h → `bulk_update_post_times` à 12:00. Vérifier `resolvedParams.blogId.label` = OTEA PRODUCTION à chaque création.
 
+## ⛔ Style papier découpé PARTOUT (règle de Maxime, 01/01/2027)
+
+Maxime a vu sortir un post et des stories à l'ancien style le lendemain de l'adoption du papier découpé :
+« on a fait tout un nouveau style, et là je vois une publication, c'est l'ancien style, c'est pas possible ».
+**Tout visuel de ce compte est en papier découpé : carrousels, posts à une image ET stories.** Cette règle
+prime sur tout ce que l'historique ci-dessous raconte des anciennes stories.
+
+- **Post à une image** : spec `carrousels/otea-production/<date>-<slug>.json` avec `"format": "affiche"` et une
+  seule slide de gabarit `scene`, rendue par `scripts/carrousel.py`. Jamais une photo brute seule.
+- **Story du jour** : spec `stories/otea-production/<date>-<slug>.json` sans `temps_fort`, une scène, `"duree": 6`,
+  rendue par `scripts/mini_story.py` (Mac seulement). Modèles : les neuf specs du 02 au 10/01/2027.
+- **Interdit** : reprendre les sept vidéos de la rotation d'août à décembre 2026 (titre blanc, barre orange,
+  photo sur fond flouté), `carte-story.py` et `story-photo.py` pour ce compte. Les vidéos sont dans
+  `medias_retenus` de `reviews/config.json` : la relève ne les publie plus.
+- **Impossible de rendre (pas de Mac)** : laisser le créneau vide et le dire dans le bilan. Jamais l'ancien style
+  en remplacement.
+- Photos de Maxime en studio (Agnès Colombo, 28/03/2025) : clés `studio-*` du manifeste.
+
 ## Stories quotidiennes août 2026 (28/07/2026)
 - Banque 7 stories 9:16 `medias/otea-production/ia/stories/` (lun belle-semaine, mar idée-vidéo, mer coulisses, jeu conseil, ven parlons-projet, sam captation, dim inspiration). DA orange/noir/teal. Vérifiées.
 - **31 stories planifiées ✅** 01→31/08 à 10:00, IG+FB (stories LinkedIn non supportées), brouillon, via `bulk_schedule_stories`.
@@ -66,7 +84,7 @@ déjà muettes — non touchées. Anciens brouillons supprimés : 355805250, …
 ## Carrousel hebdo (créneau du mercredi, 12h, Instagram + Facebook + LinkedIn)
 - **Typologie** : B2B projet → la preuve est la méthode et le cadrage. **Cible** : dirigeant ou responsable communication de PME, souvent échaudé par une première vidéo qui n'a rien donné. Ce qu'il veut vérifier : que ça sert un objectif business et que ça ne va pas immobiliser son entreprise.
 - **Archétypes prioritaires** : A2 (erreurs), A1 (méthode), A8 (rétroplanning saisonnier), A7 (coulisses, lève l'objection « on va bloquer les bureaux »). A6 possible mais **toute statistique du secteur exige une source web datée**.
-- **DA carrousel** (`scripts/themes.json` → `otea-production`) : fond #201E1E, texte #F1F1F1, accent orange #FF5800, secondaire vert d'eau #ACC1C0, titres en capitales, sans filet. Charte Brandbook 2026, police Forma DJR Display si installée.
+- **DA carrousel** : style « papier découpé », adopté par Maxime le 31/12/2026 (`carrousels-hebdo.md`, §6). Un objet en papier et une vraie photo détourée par slide, peu de texte. Couleurs de la charte : #FF5800, #201E1E, #F1F1F1, #ACC1C0. Titres en Sofia Sans Extra Condensed, corps en Inter Display.
 - **Planifiés (spec dans `carrousels/otea-production/`)** : 12/08 A2 « 5 erreurs qui plombent une vidéo d'entreprise » · 19/08 A1 « De l'idée au film livré » · 26/08 A8 « Vœux 2027 : le rétroplanning » (temps fort sept-oct de la fiche) · 02/09 A7 « Ce qui se passe le jour du tournage ».
 - **Réserve de sujets** : « Vertical ou horizontal : comment choisir » (A5) · « Ce qu'une journée de tournage peut produire » (A1, argument déclinaisons) · budgets Q4 et plans de com (A8, septembre) · cas client commenté (A3, avec accord).
 - **Vigilance** : les fourchettes de devis ne sont pas renseignées → aucun tarif ni délai chiffré tant que Maxime ne les fournit pas. Ce compte est aussi la vitrine de l'offre CM : un carrousel réussi ici est un cas d'usage commercial réutilisable.
@@ -150,3 +168,15 @@ dans le scratchpad de la session (`otea-2110/journal-ids.json`).
 
 ## Rendez-vous mensuel
 - **Récap photo du mois** (demande de Maxime, 22/10/2026) : chaque dernier jour du mois à 12:00, un carrousel de 6 à 10 vraies photos du mois (coulisses, tournages, lieux), vouvoiement, « nous », CTA « écrivez-nous en message ». Préparé le 28 par la tâche Cowork `recap-photo-mois`, publié par la relève. Aucun tiers identifiable sans accord noté.
+
+## Routine du lundi 28/12/2026 : semaine du 4 au 10 janvier 2027
+La semaine était vide (aucun post, aucune story après le 03/01). Créés en brouillon, la relève les arme :
+- **Stories** 04 au 10/01 à 10:00, Instagram et Facebook, mêmes sept vidéos muettes que les semaines
+  précédentes : 489282642, 489282650, 489282658, 489282670, 489282683, 489282692, 489282701.
+- **Lun 04/01 12:00** (489286681) : « le plan de communication 2027 », photo 01 (08decdeb).
+- **Mer 06/01 12:00** (496241554 depuis le 31/12, brouillon, uuid 933972810410444150) : carrousel A2 « 4 erreurs qui gâchent le film de votre séminaire »,
+  spec `carrousels/otea-production/2027-01-06-erreurs-captation-seminaire.json`, slides refaites en papier découpé le 31/12. Vise les séminaires de mars et avril (fenêtre J-60).
+- **Ven 08/01 12:00** (489286722) : « Combien de temps allez-vous bloquer nos bureaux ? », photo 18 (5f97a127).
+- Crédit Homé-Sanfaute posé dans les trois légendes ; sur LinkedIn le tag reste à poser à la main.
+- Le carrousel A8 du 30/12 (402271737) est toujours retenu par sa ligne « à approuver » (disponibilités de
+  février et d'avril) : sans réponse de Maxime, le mercredi 30/12 reste sans publication.
