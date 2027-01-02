@@ -72,11 +72,13 @@ RESEAUX = {"instagram": "IG", "facebook": "FB", "tiktok": "TikTok", "linkedin": 
            "gmb": "GMB"}
 # Deux formes : le gabarit en capitales ([VAINQUEUR], [À COMPLÉTER]) et la consigne en
 # toutes lettres laissée entre crochets (« [Pourquoi je filme : à écrire avec tes mots] »).
-# La seconde passait le garde-fou : le post Filmakers du 03/01/2027 a été armé avec deux
-# crochets vides (relevé le 27/12/2026). Un crochet banal en minuscules ([lien]) reste permis.
+# La seconde passait le garde-fou : le post Filmakers du 08/12/2026 a été armé avec
+# « [Jours où je suis sur place : à compléter] » (relevé le 30/11), celui du 03/01/2027 avec
+# deux crochets vides (relevé le 27/12/2026). Un crochet banal en minuscules ([lien]) reste permis.
 PLACEHOLDER = re.compile(
     r"\[[A-ZÀ-Ü0-9][A-ZÀ-Ü0-9 +/'-]*\]"
-    r"|\[[^\]\n]*(?i:\b[àa] (?:compl[ée]ter|[ée]crire|remplir|confirmer|pr[ée]ciser|valider))\b[^\]\n]*\]")
+    r"|\[[^\]\n]*(?i:\b[àa] (?:compl[ée]ter|[ée]crire|remplir|confirmer|pr[ée]ciser|valider"
+    r"|v[ée]rifier|d[ée]finir))\b[^\]\n]*\]")
 # Règle de rédaction de Maxime (mémoire redaction-sans-tirets) : aucun tiret cadratin ni
 # double tiret dans un texte publié. Une légende qui en contient n'est pas publiée seule.
 TIRET = re.compile(r"[—–]|--")
