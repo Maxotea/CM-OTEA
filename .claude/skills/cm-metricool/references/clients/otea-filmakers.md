@@ -14,6 +14,18 @@
 - Pas de carte de texte seul non plus (01/01/2027) : « 365 jours et une carte vide », texte sur fond uni, est sortie ce jour-là à 18 h et Maxime l'a prise pour un carrousel de plus. Un Reel, sinon une vraie photo ; sans l'un ni l'autre, laisser le créneau vide et le signaler.
 - Les mentions de carrousel plus bas dans cette fiche sont de l'historique, pas des consignes.
 
+## Style des visuels : mot derrière + pellicule (Maxime, 02/01/2027, prime sur tout ancien style)
+Choisi sur trois pistes : « ton mélange en changeant la typo du 3 ». Outil : `scripts/visuel_filmakers.py`, un spec par visuel dans
+`visuels/otea-filmakers/` (les trois `modele-*` et datés servent d'exemples), photos dans `medias/otea-filmakers/sources/`.
+- **Couverture de Reel** (`couverture`, 1080x1920) : un seul mot géant jaune qui passe derrière la personne, ville en bas à gauche,
+  logo à droite. Le mot intrigue ; jamais un chrono. Il doit rester lisible : régler `hauteur` pour que la personne n'en cache qu'une lettre ou deux.
+- **Photo seule et story** (`pellicule`, `post` 1080x1350 ou `story` 1080x1920) : la photo dans une bande de film, le sujet entouré au
+  crayon jaune, une note de 16 signes au plus. Images voisines : d'autres photos de Maxime seul.
+- Une seule écriture : Sofia Sans Extra Condensed noir italique, en capitales. Jaune #F2E600, noir #08080A, blanc #F3F2EE, logo manuscrit.
+  Pas de police manuscrite (écartée le 02/01), ni Didot, ni Anton, ni carte de texte sans photo. Le papier découpé reste à OTEA Production.
+- Athlète reconnaissable : accord noté avant publication. Photo prise par quelqu'un d'autre : `credit`.
+- Les fiches « DA photo », « Vert et Noir » et `educatif` plus bas sont de l'historique.
+
 ## Format : la vidéo d'abord (Maxime, 23/11/2026)
 « Un carrousel, ça marche pas. La story aussi, c'est pas utile. Il faut faire des vidéos. » Il précise qu'il le répète « presque à chaque fois ».
 - Toute com, annonce ou offre de ce compte sort en **Reel** : une vraie vidéo montée depuis ses rushs ou ses films finis, avec du texte à l'écran. Ni carrousel ni story à la place, et pas de carrousel « en attendant ».

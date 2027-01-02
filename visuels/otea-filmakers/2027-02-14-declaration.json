@@ -1,0 +1,18 @@
+{
+  "slug": "2027-02-14-declaration",
+  "type": "pellicule",
+  "photo": "medias/otea-filmakers/sources/nice-en-train-de-shooter.jpg",
+  "texte": "J'aime ça",
+  "lieu": "Nice",
+  "voisines": [
+    "medias/otea-filmakers/sources/nice-accoude-barriere-teleobjectif.jpg",
+    "medias/otea-filmakers/sources/nice-verifie-ses-images.jpg"
+  ],
+  "cercle": [
+    0.57,
+    0.42,
+    0.28,
+    0.27
+  ],
+  "cadrage": "50% 40%"
+}

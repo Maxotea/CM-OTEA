@@ -1,0 +1,16 @@
+{
+  "slug": "2027-01-03-pourquoi",
+  "type": "pellicule",
+  "photo": "medias/otea-filmakers/sources/maxime-selfie-arbre.jpg",
+  "texte": "Pourquoi ?",
+  "voisines": [
+    "medias/otea-filmakers/sources/nice-verifie-ses-images.jpg",
+    "medias/otea-filmakers/sources/nice-accoude-barriere-teleobjectif.jpg"
+  ],
+  "cercle": [
+    0.5,
+    0.385,
+    0.2,
+    0.17
+  ]
+}
