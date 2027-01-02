@@ -21,3 +21,4 @@
 - [Jeu concours : mécanique virale](jeu-concours-mecanique-virale.md) : un concours ne part jamais seul ; ami identifié = chance en plus, story avec identification = chance en plus et repartage, bandeau sur chaque story, rappel dans chaque légende, tirage pondéré (règle de Maxime, 04/11/2026)
 - [Réponse automatique ≠ réponse](reponses-automatiques.md) : absence, congés, accusé de réception, départ : jamais « il a répondu » ; dire « réponse automatique », garder la date de retour ou le contact de remplacement, la relance continue (cas Hugo Boutet, Panenka, règle de Maxime, 09/11/2026)
 - [OTEA Production : papier découpé partout](style-papier-partout-otea-production.md) : posts et stories aussi, et un nouveau style s'applique à ce qui est déjà programmé (règle de Maxime, 01/01/2027)
+- [Otea Filmakers : mot derrière et pellicule](style-filmakers-mot-derriere-pellicule.md) : style de tous les visuels du compte depuis le 02/01/2027

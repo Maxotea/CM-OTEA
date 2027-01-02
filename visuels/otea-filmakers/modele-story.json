@@ -1,0 +1,18 @@
+{
+  "slug": "modele-story",
+  "type": "pellicule",
+  "format": "story",
+  "photo": "medias/otea-filmakers/sources/nice-telephone-banderole-hyrox.jpg",
+  "texte": "Repérage",
+  "lieu": "Nice",
+  "voisines": [
+    "medias/otea-filmakers/sources/nice-verifie-ses-images.jpg",
+    "medias/otea-filmakers/sources/nice-accoude-barriere-teleobjectif.jpg"
+  ],
+  "cercle": [
+    0.38,
+    0.31,
+    0.23,
+    0.19
+  ]
+}
