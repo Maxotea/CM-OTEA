@@ -76,7 +76,11 @@ RESEAUX = {"instagram": "IG", "facebook": "FB", "tiktok": "TikTok", "linkedin": 
 # crochets vides (relevé le 27/12/2026). Un crochet banal en minuscules ([lien]) reste permis.
 PLACEHOLDER = re.compile(
     r"\[[A-ZÀ-Ü0-9][A-ZÀ-Ü0-9 +/'-]*\]"
-    r"|\[[^\]\n]*(?i:\b[àa] (?:compl[ée]ter|[ée]crire|remplir|confirmer|pr[ée]ciser|valider))\b[^\]\n]*\]")
+    r"|\[[^\]\n]*(?i:\b[àa] (?:compl[ée]ter|[ée]crire|remplir|confirmer|pr[ée]ciser|valider))\b[^\]\n]*\]"
+    # Troisième forme : une consigne de plusieurs mots sans verbe d'action
+    # (« Photos : [crédit du photographe] », post Filmakers du 30/11/2026, armé en automatique).
+    # Un mot seul en minuscules ([lien]) reste permis.
+    r"|\[[^\[\]\n]*\s[^\[\]\n]*\]")
 # Règle de rédaction de Maxime (mémoire redaction-sans-tirets) : aucun tiret cadratin ni
 # double tiret dans un texte publié. Une légende qui en contient n'est pas publiée seule.
 TIRET = re.compile(r"[—–]|--")
