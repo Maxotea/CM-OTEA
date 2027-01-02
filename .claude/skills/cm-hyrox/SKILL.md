@@ -156,6 +156,7 @@ choix pour chaque contenu :
    l'élément de référence de l'athlète. **Jamais de visage généré, jamais une scène de course
    fabriquée** : sur un compte de sport, une image inventée passée pour un vrai moment est la faute
    qui ne se rattrape pas.
+   Les images se génèrent sur le site higgsfield.ai, jamais par le connecteur (crédits) : `.claude/memories/higgsfield-images-sur-le-site.md`.
 
 **Tout se crée en brouillon** (`draft: true`, `autoPublish: false`), média présent ou non : c'est la
 règle n°1 de `CLAUDE.md`, elle prime sur ce skill. La validation passe par la review client ou par
