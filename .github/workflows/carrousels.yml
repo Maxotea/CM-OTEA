@@ -62,11 +62,23 @@ jobs:
             echo "date=$(date -d 'next Wednesday' +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Valider les specs
-        run: python3 scripts/carrousel.py carrousels/ --check
-
-      - name: Rendre les slides
-        run: python3 scripts/carrousel.py carrousels/
+      # Seulement les specs de la semaine visée : rendre tout le dossier faisait tomber la
+      # planification de tous les comptes dès qu'une vieille spec plantait (du 13/11 au
+      # 25/12/2026, le style educatif d'Otea Filmakers). La validation de toutes les specs
+      # reste faite à chaque push par tests.yml. Sans spec, on passe : publier.py s'arrête
+      # ensuite avec un message clair.
+      - name: Valider et rendre les slides de la semaine
+        env:
+          SEMAINE: ${{ steps.semaine.outputs.date }}
+        run: |
+          shopt -s nullglob
+          specs=(carrousels/*/"$SEMAINE"-*.json)
+          if [ ${#specs[@]} -eq 0 ]; then
+            echo "Aucune spec pour $SEMAINE, rien à rendre."
+            exit 0
+          fi
+          python3 scripts/carrousel.py "${specs[@]}" --check
+          python3 scripts/carrousel.py "${specs[@]}"
 
       - name: Planifier dans Metricool
         env:
